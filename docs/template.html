@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Mermaid SVG Renderer</title>
+  <style>
+    body { background: white; margin: 0; padding: 20px; display: flex; justify-content: center; }
+  </style>
+</head>
+<body>
+<div class="mermaid" id="diagram">
+%%MMD_CONTENT%%
+</div>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script>
+mermaid.initialize({
+  startOnLoad: true,
+  theme: 'base',
+  themeVariables: {
+    primaryColor: '#FFFFFF',
+    primaryTextColor: '#000000',
+    primaryBorderColor: '#000000',
+    lineColor: '#000000',
+    secondaryColor: '#FFFFFF',
+    tertiaryColor: '#FFFFFF'
+  },
+  securityLevel: 'loose',
+  fontFamily: 'Microsoft YaHei, SimHei, sans-serif'
+});
+</script>
+</body>
+</html>

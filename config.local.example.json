@@ -1,0 +1,7 @@
+{
+  "neo4j": {
+    "url": "http://localhost:7474",
+    "username": "text",
+    "password": "123456"
+  }
+}

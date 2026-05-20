@@ -1,0 +1,40 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Author" content="15575772636">
+  <meta name="LastAuthor" content="15575772636">
+  <meta name="CreationTime" content="2026-05-10T15:46:00Z">
+  <meta name="ModificationTime" content="2026-05-10T15:46:00Z">
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.2">
+  <style type="text/css">
+    p.p3 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 12.0px 'Times New Roman'}
+    p.p4 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: center; font: 12.0px 'Times New Roman'; min-height: 15.0px}
+    p.p5 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: center; font: 10.5px 'Times New Roman'}
+    p.p6 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Times New Roman'; min-height: 15.0px}
+    li.li1 {margin: 8.0px 0.0px 8.0px 0.0px; font: 15.0px 'Times New Roman'}
+    li.li2 {margin: 8.0px 0.0px 8.0px 0.0px; font: 14.0px 'Times New Roman'}
+    ul.ul1 {list-style-type: disc}
+  </style>
+</head>
+<body>
+<ul class="ul1">
+  <li class="li1">4.5 数据库设计</li>
+  <li class="li2">4.5.1 概念设计</li>
+</ul>
+<p dir="rtl" class="p3">本系统的概念设计采用实体-关系（E-R）模型描述知识图谱中的实体类型及其关联关系。系统包含七类实体：疾病（Disease）、症状（Symptom）、药品（Drug）、食物（Food）、检查项目（Check）、科室（Department）和生产商（Producer）。实体之间的主要关系包括12种类型：疾病与症状之间的has_symptom关系（表示疾病表现出哪些症状）、疾病与疾病之间的acompany_with关系（表示疾病常伴随的其他疾病）、疾病与药品之间的common_drug关系（表示疾病常用药品）和recommand_drug关系（表示疾病推荐药品）、疾病与食物之间的do_eat关系（表示疾病宜食）、no_eat关系（表示疾病忌食）和recommand_eat关系（表示疾病推荐食物）、疾病与检查项目之间的need_check关系（表示疾病需要做的检查）、疾病与科室之间的belongs_to关系（表示疾病所属科室）、科室与科室之间的层级关系（表示科室的上下级归属）、以及生产商与药品之间的drugs_of关系（表示生产商生产的药品）[14]。图4.8展示了知识图谱中各实体类型之间的主要关系（局部E-R图），各实体的主要属性和关系类型在图中以规范的E-R图形符号表示。</p>
+<p class="p4"><br></p>
+<p class="p5">图4.8<span class="Apple-converted-space">  </span>知识图谱局部E-R图</p>
+<p dir="rtl" class="p3">在局部E-R图的基础上，将全部七类实体和十二类关系整合在一起，形成完整的知识图谱概念模型。图4.9展示了整合后的完整E-R图，该图以疾病实体为核心，放射状连接症状、药品、食物、检查项目、科室和生产商等实体类型，清晰展示了各实体类型之间的主要关联关系。该概念模型是后续逻辑设计（节点标签设计、关系类型设计、属性设计）的基础，也是理解整个知识图谱数据结构的关键参考。在构建知识图谱时，系统按照该E-R图的设计，通过py2neo库在Neo4j数据库中创建相应的节点和关系，并在节点上设置对应的属性字段。</p>
+<p class="p4"><br></p>
+<p class="p5">图4.9 知识图谱整合E-R图</p>
+<ul class="ul1">
+  <li class="li2">4.5.2 逻辑设计</li>
+</ul>
+<p dir="rtl" class="p3">在Neo4j图数据库中，概念模型中的实体对应为节点（Node），实体属性对应为节点属性（Property），实体之间的关系对应为关系（Relationship）。本系统各实体节点的属性设计如下：疾病节点（Disease）包含name（疾病名称）、desc（描述）、prevent（预防措施）、cause（发病原因）、easy_get（易感人群）、cure_department（所属科室）、cure_way（治疗方式）、cure_lasttime（治疗周期）和cured_prob（治愈概率）等属性。症状节点（Symptom）包含name属性；药品节点（Drug）包含name属性；食物节点（Food）包含name属性；检查项目节点（Check）包含name属性；科室节点（Department）包含name属性；生产商节点（Producer）包含name属性。这种以疾病为中心、各实体通过关系相连的建模方式，参考了谭平等人[8]在抑郁症知识图谱中的设计思路，能够保证数据查询的高效性和直观性。在Cypher查询时，可以通过模式匹配语法（如MATCH (m:Disease {name: $name}:Symptom) RETURN n.name）高效地查询与某疾病关联的所有症状和两者之间的关系属性。</p>
+<p class="p6"><br></p>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="550" viewBox="0 0 900 550">
+<rect width="100%" height="100%" fill="white"/>
+<text x="450" y="30" font-size="14" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black" font-weight="bold">图5.2  Neo4j Browser知识图谱数据</text>
+<rect x="30" y="50" width="840" height="480" fill="white" stroke="black" stroke-width="2"/>
+<rect x="30" y="50" width="840" height="30" fill="#E8E8E8" stroke="black" stroke-width="1"/>
+<text x="45" y="70" font-size="11" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="start" fill="#333">Neo4j Browser - http://localhost:7474</text>
+<rect x="780" y="58" width="18" height="14" fill="#FF5F56" stroke="black" stroke-width="0.5"/>
+<rect x="805" y="58" width="18" height="14" fill="#FFBD2E" stroke="black" stroke-width="0.5"/>
+<rect x="830" y="58" width="18" height="14" fill="#27C93F" stroke="black" stroke-width="0.5"/>
+<rect x="30" y="80" width="180" height="450" fill="#F8F8F8" stroke="black" stroke-width="1"/>
+<text x="45" y="105" font-size="10" font-family="Consolas, "Microsoft YaHei", SimHei, monospace" text-anchor="start" fill="black">:server</text>
+<text x="45" y="125" font-size="9" font-family="Consolas, "Microsoft YaHei", SimHei, monospace" text-anchor="start" fill="#666">  bolg-4.4.31</text>
+<text x="45" y="150" font-size="10" font-family="Consolas, "Microsoft YaHei", SimHei, monospace" text-anchor="start" fill="black">:db</text>
+<text x="45" y="170" font-size="9" font-family="Consolas, "Microsoft YaHei", SimHei, monospace" text-anchor="start" fill="#666">  neo4j</text>
+<text x="45" y="195" font-size="10" font-family="Consolas, "Microsoft YaHei", SimHei, monospace" text-anchor="start" fill="black">:param</text>
+<text x="45" y="215" font-size="10" font-family="Consolas, "Microsoft YaHei", SimHei, monospace" text-anchor="start" fill="black">:queries</text>
+<rect x="40" y="240" width="160" height="60" fill="white" stroke="#DDD" stroke-width="1"/>
+<text x="45" y="260" font-size="9" font-family="Consolas, "Microsoft YaHei", SimHei, monospace" text-anchor="start" fill="black">Nodes: 8,492</text>
+<text x="45" y="278" font-size="9" font-family="Consolas, "Microsoft YaHei", SimHei, monospace" text-anchor="start" fill="black">Relationships: 14,235</text>
+<rect x="220" y="90" width="640" height="50" fill="white" stroke="#4A90A4" stroke-width="1"/>
+<text x="230" y="115" font-size="14" font-family="Consolas, "Microsoft YaHei", SimHei, monospace" text-anchor="start" fill="#4A90A4" font-weight="bold">$</text>
+<text x="250" y="118" font-size="11" font-family="Consolas, "Microsoft YaHei", SimHei, monospace" text-anchor="start" fill="black">MATCH (n) RETURN n LIMIT 25</text>
+<rect x="790" y="100" width="60" height="28" fill="#4A90A4" stroke="#4A90A4" stroke-width="1"/>
+<text x="820" y="118" font-size="11" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="white" font-weight="bold">Run</text>
+<rect x="215" y="150" width="650" height="300" fill="#FAFAFA" stroke="#DDD" stroke-width="1"/>
+<rect x="375" y="215" width="70" height="30" fill="#FFB6C1" stroke="black" stroke-width="1.5"/>
+<text x="410" y="235" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black" font-weight="bold">感冒</text>
+<rect x="625" y="235" width="70" height="30" fill="#FFB6C1" stroke="black" stroke-width="1.5"/>
+<text x="660" y="255" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black" font-weight="bold">糖尿病</text>
+<rect x="825" y="285" width="70" height="30" fill="#FFB6C1" stroke="black" stroke-width="1.5"/>
+<text x="860" y="305" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black" font-weight="bold">高血压</text>
+<rect x="525" y="335" width="70" height="30" fill="#FFB6C1" stroke="black" stroke-width="1.5"/>
+<text x="560" y="355" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black" font-weight="bold">肺炎</text>
+<rect x="725" y="385" width="70" height="30" fill="#FFB6C1" stroke="black" stroke-width="1.5"/>
+<text x="760" y="405" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black" font-weight="bold">冠心病</text>
+<rect x="330" y="315" width="60" height="30" fill="#90EE90" stroke="black" stroke-width="1.5"/>
+<text x="360" y="335" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">发烧</text>
+<rect x="480" y="385" width="60" height="30" fill="#90EE90" stroke="black" stroke-width="1.5"/>
+<text x="510" y="405" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">咳嗽</text>
+<rect x="680" y="215" width="60" height="30" fill="#90EE90" stroke="black" stroke-width="1.5"/>
+<text x="710" y="235" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">头痛</text>
+<rect x="880" y="355" width="60" height="30" fill="#90EE90" stroke="black" stroke-width="1.5"/>
+<text x="910" y="375" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">胸闷</text>
+<rect x="570" y="435" width="80" height="30" fill="#87CEEB" stroke="black" stroke-width="1.5"/>
+<text x="610" y="455" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">阿莫西林</text>
+<rect x="770" y="455" width="80" height="30" fill="#87CEEB" stroke="black" stroke-width="1.5"/>
+<text x="810" y="475" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">二甲双胍</text>
+<rect x="435" y="455" width="50" height="30" fill="#FFD700" stroke="black" stroke-width="1.5"/>
+<text x="460" y="475" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">梨</text>
+<rect x="935" y="415" width="50" height="30" fill="#FFD700" stroke="black" stroke-width="1.5"/>
+<text x="960" y="435" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">芹菜</text>
+<rect x="280" y="415" width="60" height="30" fill="#DDA0DD" stroke="black" stroke-width="1.5"/>
+<text x="310" y="435" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">血常规</text>
+<rect x="680" y="515" width="60" height="30" fill="#F0E68C" stroke="black" stroke-width="1.5"/>
+<text x="710" y="535" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">内科</text>
+<line x1="410" y1="230" x2="360" y2="330" stroke="#666" stroke-width="1"/>
+<text x="385.0" y="275.0" font-size="8" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="#666">症状</text>
+<line x1="660" y1="250" x2="510" y2="400" stroke="#666" stroke-width="1"/>
+<text x="585.0" y="320.0" font-size="8" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="#666">症状</text>
+<line x1="660" y1="250" x2="710" y2="230" stroke="#666" stroke-width="1"/>
+<text x="685.0" y="235.0" font-size="8" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="#666">症状</text>
+<line x1="560" y1="350" x2="510" y2="400" stroke="#666" stroke-width="1"/>
+<text x="535.0" y="370.0" font-size="8" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="#666">症状</text>
+<line x1="860" y1="300" x2="910" y2="370" stroke="#666" stroke-width="1"/>
+<text x="885.0" y="330.0" font-size="8" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="#666">症状</text>
+<line x1="560" y1="350" x2="610" y2="450" stroke="#666" stroke-width="1"/>
+<text x="585.0" y="395.0" font-size="8" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="#666">用药</text>
+<line x1="660" y1="250" x2="810" y2="470" stroke="#666" stroke-width="1"/>
+<text x="735.0" y="355.0" font-size="8" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="#666">用药</text>
+<line x1="410" y1="230" x2="460" y2="470" stroke="#666" stroke-width="1"/>
+<text x="435.0" y="345.0" font-size="8" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="#666">宜吃</text>
+<line x1="560" y1="350" x2="960" y2="430" stroke="#666" stroke-width="1"/>
+<text x="760.0" y="385.0" font-size="8" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="#666">宜吃</text>
+<line x1="560" y1="350" x2="310" y2="430" stroke="#666" stroke-width="1"/>
+<text x="435.0" y="385.0" font-size="8" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="#666">检查</text>
+<line x1="560" y1="350" x2="710" y2="530" stroke="#666" stroke-width="1"/>
+<text x="635.0" y="435.0" font-size="8" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="#666">科室</text>
+<rect x="685" y="155" width="170" height="150" fill="white" stroke="#DDD" stroke-width="1"/>
+<rect x="690" y="175" width="15" height="15" fill="#FFB6C1" stroke="black" stroke-width="0.8"/>
+<text x="715" y="187" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="start" fill="black">Disease 疾病</text>
+<rect x="690" y="197" width="15" height="15" fill="#90EE90" stroke="black" stroke-width="0.8"/>
+<text x="715" y="209" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="start" fill="black">Symptom 症状</text>
+<rect x="690" y="219" width="15" height="15" fill="#87CEEB" stroke="black" stroke-width="0.8"/>
+<text x="715" y="231" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="start" fill="black">Drug 药品</text>
+<rect x="690" y="241" width="15" height="15" fill="#FFD700" stroke="black" stroke-width="0.8"/>
+<text x="715" y="253" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="start" fill="black">Food 食物</text>
+<rect x="690" y="263" width="15" height="15" fill="#DDA0DD" stroke="black" stroke-width="0.8"/>
+<text x="715" y="275" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="start" fill="black">Check 检查</text>
+<rect x="690" y="285" width="15" height="15" fill="#F0E68C" stroke="black" stroke-width="0.8"/>
+<text x="715" y="297" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="start" fill="black">Department 科室</text>
+<rect x="210" y="470" width="660" height="30" fill="#E8E8E8" stroke="black" stroke-width="1"/>
+<text x="225" y="490" font-size="10" font-family="Consolas, "Microsoft YaHei", SimHei, monospace" text-anchor="start" fill="black">Displaying 11 nodes, 11 relationships</text>
+<text x="855" y="490" font-size="10" font-family="Consolas, "Microsoft YaHei", SimHei, monospace" text-anchor="end" fill="black">2.47 ms</text>
+</svg>

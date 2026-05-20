@@ -1,0 +1,1156 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>医疗知识图谱问答系统</title>
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <style>
+    :root {
+      color-scheme: light;
+      --sky-50:  #f0f9ff;
+      --sky-100: #e0f2fe;
+      --sky-200: #bae6fd;
+      --sky-400: #38bdf8;
+      --sky-500: #0ea5e9;
+      --sky-600: #0284c7;
+      --sky-700: #0369a1;
+
+      --bg:       #f0f9ff;
+      --panel:    #ffffff;
+      --panel-2:  #f8fcff;
+      --text:     #0f2a4a;
+      --muted:    #64748b;
+      --line:     #cce4f7;
+      --accent:   var(--sky-600);
+      --accent-2: var(--sky-700);
+
+      --node-disease:    var(--sky-600);
+      --node-symptom:   #f97316;
+      --node-drug:      #22c55e;
+      --node-food:      #eab308;
+      --node-check:     #a78bfa;
+      --node-department:#94a3b8;
+
+      --shadow-sm:  0 1px 3px rgba(14, 84, 124, 0.08);
+      --shadow-md:  0 4px 16px rgba(14, 84, 124, 0.10);
+      --shadow-lg:  0 10px 32px rgba(14, 84, 124, 0.14);
+      --radius-sm:  6px;
+      --radius:     10px;
+      --radius-lg:  14px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Microsoft YaHei", "PingFang SC", -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+    }
+
+    /* ── 滚动条 ── */
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: var(--sky-300, #7dd3fc); border-radius: 3px; }
+
+    /* ── Header ── */
+    header {
+      background: var(--panel);
+      border-bottom: 1px solid var(--line);
+      box-shadow: var(--shadow-sm);
+      position: sticky; top: 0; z-index: 100;
+    }
+    .header-inner {
+      max-width: 1400px; margin: 0 auto;
+      padding: 0 20px;
+      display: flex; align-items: center; gap: 16px;
+      height: 56px;
+    }
+    .header-logo {
+      display: flex; align-items: center; gap: 10px;
+      text-decoration: none; color: var(--text);
+      flex-shrink: 0;
+    }
+    .header-logo svg { width: 28px; height: 28px; color: var(--accent); }
+    .header-logo-text { font-size: 16px; font-weight: 700; color: var(--accent-2); }
+    .header-sep { width: 1px; height: 24px; background: var(--line); flex-shrink: 0; }
+
+    .stats-row {
+      display: flex; gap: 6px; flex: 1; flex-wrap: wrap;
+    }
+    .stat-chip {
+      display: flex; align-items: center; gap: 5px;
+      background: var(--sky-50);
+      border: 1px solid var(--sky-200);
+      border-radius: 20px;
+      padding: 3px 10px;
+      font-size: 12px; color: var(--sky-700);
+      white-space: nowrap;
+    }
+    .stat-chip .dot {
+      width: 6px; height: 6px; border-radius: 50%;
+      background: var(--accent);
+    }
+    .stat-chip .val { font-weight: 600; }
+
+    /* ── Main layout ── */
+    .main {
+      display: flex; gap: 0;
+      max-width: 1400px; margin: 0 auto;
+      padding: 16px 16px 32px;
+      gap: 16px;
+      min-height: calc(100vh - 56px);
+    }
+
+    /* ── Sidebar ── */
+    .sidebar {
+      width: 200px; flex-shrink: 0;
+      display: flex; flex-direction: column; gap: 16px;
+    }
+    .sidebar-card {
+      background: var(--panel);
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow-sm);
+      padding: 14px;
+    }
+    .sidebar-title {
+      font-size: 11px; font-weight: 600; letter-spacing: 0.06em;
+      color: var(--muted); text-transform: uppercase; margin-bottom: 10px;
+    }
+    .nav-item {
+      display: flex; align-items: center; gap: 8px;
+      padding: 8px 10px; border-radius: var(--radius-sm);
+      cursor: pointer; font-size: 14px; color: var(--muted);
+      transition: all 150ms ease;
+      user-select: none;
+    }
+    .nav-item:hover { background: var(--sky-50); color: var(--accent); }
+    .nav-item.active {
+      background: var(--sky-100); color: var(--accent);
+      font-weight: 600;
+    }
+    .nav-item svg { width: 16px; height: 16px; flex-shrink: 0; }
+
+    .example-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; }
+    .example-list li {
+      display: flex; align-items: flex-start; gap: 6px;
+      padding: 6px 8px; border-radius: var(--radius-sm);
+      font-size: 12px; color: var(--muted); cursor: pointer;
+      transition: all 150ms ease; line-height: 1.4;
+    }
+    .example-list li:hover { background: var(--sky-50); color: var(--accent); }
+    .eq-icon { flex-shrink: 0; margin-top: 1px; }
+
+    /* ── Page container ── */
+    .page { display: none; flex: 1; min-width: 0; }
+    .page.active { display: flex; flex-direction: column; gap: 16px; }
+
+    /* ── Cards ── */
+    .card {
+      background: var(--panel);
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+      transition: box-shadow 200ms ease;
+    }
+    .card-header {
+      display: flex; align-items: center; gap: 10px;
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--line);
+      background: var(--panel-2);
+    }
+    .card-icon {
+      width: 30px; height: 30px; border-radius: var(--radius-sm);
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    .card-icon svg { width: 16px; height: 16px; }
+    .card-icon.blue   { background: var(--sky-100); color: var(--accent); }
+    .card-icon.orange { background: #fff7ed; color: #ea580c; }
+    .card-icon.green  { background: #f0fdf4; color: #16a34a; }
+    .card-icon.purple { background: #faf5ff; color: #7c3aed; }
+    .card-title { font-size: 14px; font-weight: 600; color: var(--text); }
+    .card-body { padding: 16px; }
+
+    /* ── QA Page ── */
+    .qa-layout {
+      display: flex; gap: 16px; flex: 1; min-height: 0;
+    }
+    .qa-left { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 16px; }
+    .qa-right { width: 340px; flex-shrink: 0; }
+
+    .qa-input-wrap { display: flex; flex-direction: column; gap: 10px; }
+    .qa-textarea {
+      width: 100%; min-height: 100px; resize: vertical;
+      border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 12px; font-size: 14px; font-family: inherit;
+      background: var(--panel-2); color: var(--text);
+      transition: border-color 200ms ease, box-shadow 200ms ease;
+      line-height: 1.6;
+    }
+    .qa-textarea:focus {
+      outline: none; border-color: var(--sky-400);
+      box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.12);
+    }
+    .qa-toolbar {
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .qa-tips { font-size: 12px; color: var(--muted); }
+    .btn-ask {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: var(--accent); color: white; border: none;
+      border-radius: var(--radius); padding: 8px 18px;
+      font-size: 14px; font-weight: 600; cursor: pointer;
+      font-family: inherit;
+      transition: all 150ms ease;
+    }
+    .btn-ask:hover { background: var(--accent-2); box-shadow: var(--shadow-md); transform: translateY(-1px); }
+    .btn-ask:active { transform: translateY(0); }
+    .btn-ask svg { width: 14px; height: 14px; }
+    .status-text { font-size: 12px; color: var(--muted); }
+
+    .answer-body { font-size: 14px; line-height: 1.8; color: var(--text); }
+    .answer-body p { margin: 0 0 10px; }
+    .answer-empty { text-align: center; padding: 32px; color: var(--muted); font-size: 14px; }
+    .answer-meta {
+      display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px;
+      padding-bottom: 12px; border-bottom: 1px solid var(--line);
+    }
+    .tag { display: inline-flex; align-items: center; gap: 4px; padding: 3px 10px; border-radius: 20px; font-size: 12px; font-weight: 500; }
+    .tag-disease  { background: var(--sky-100); color: var(--accent-2); }
+    .tag-symptom   { background: #fff7ed; color: #ea580c; }
+    .tag-question  { background: #f5f3ff; color: #7c3aed; }
+
+    /* ── Graph panel ── */
+    #graphContainer { height: 320px; position: relative; overflow: hidden; }
+    #graphSvg { width: 100%; height: 100%; }
+    .graph-empty { display: flex; align-items: center; justify-content: center; height: 100%; color: var(--muted); font-size: 13px; }
+    .graph-controls {
+      display: flex; gap: 8px; flex-wrap: wrap;
+      padding: 10px 14px;
+      border-top: 1px solid var(--line);
+    }
+    .graph-filter-btn {
+      display: inline-flex; align-items: center; gap: 4px;
+      padding: 4px 10px; border-radius: 20px; border: 1px solid var(--line);
+      background: var(--panel); font-size: 12px; cursor: pointer;
+      color: var(--muted); font-family: inherit;
+      transition: all 150ms ease;
+    }
+    .graph-filter-btn:hover { border-color: var(--sky-400); color: var(--accent); }
+    .graph-filter-btn.active { background: var(--sky-100); border-color: var(--sky-400); color: var(--accent); font-weight: 600; }
+    .graph-filter-btn .dot { width: 8px; height: 8px; border-radius: 50%; }
+
+    /* ── Graph tooltip ── */
+    .graph-tooltip {
+      position: fixed; pointer-events: none;
+      background: rgba(15, 42, 74, 0.92); color: white;
+      padding: 6px 12px; border-radius: var(--radius-sm);
+      font-size: 13px; font-weight: 500;
+      z-index: 1000; opacity: 0;
+      transition: opacity 150ms ease;
+      max-width: 200px; white-space: nowrap;
+    }
+    .graph-tooltip.visible { opacity: 1; }
+
+    /* D3 nodes */
+    .node { cursor: pointer; }
+    .node circle { stroke: white; stroke-width: 2px; transition: r 150ms ease; }
+    .node:hover circle { stroke-width: 3px; }
+    .node text { font-size: 11px; font-family: "Microsoft YaHei", sans-serif; pointer-events: none; fill: var(--text); }
+    .link { stroke-opacity: 0.5; fill: none; }
+    .link-label { font-size: 10px; fill: var(--muted); pointer-events: none; }
+
+    /* ── Disease list page ── */
+    .disease-search-bar {
+      display: flex; gap: 10px; align-items: center; flex-wrap: wrap;
+    }
+    .search-input-wrap {
+      position: relative; flex: 1; min-width: 200px;
+    }
+    .search-input-wrap svg {
+      position: absolute; left: 10px; top: 50%; transform: translateY(-50%);
+      width: 14px; height: 14px; color: var(--muted); pointer-events: none;
+    }
+    .search-input {
+      width: 100%; padding: 8px 12px 8px 34px;
+      border: 1px solid var(--line); border-radius: var(--radius);
+      font-size: 14px; font-family: inherit;
+      background: var(--panel-2); color: var(--text);
+      transition: border-color 200ms ease;
+    }
+    .search-input:focus { outline: none; border-color: var(--sky-400); }
+    .page-info { font-size: 13px; color: var(--muted); white-space: nowrap; }
+
+    .disease-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 12px;
+    }
+    .disease-card {
+      background: var(--panel-2); border: 1px solid var(--line);
+      border-radius: var(--radius); padding: 14px;
+      cursor: pointer; transition: all 200ms ease;
+    }
+    .disease-card:hover {
+      border-color: var(--sky-400); box-shadow: var(--shadow-md);
+      transform: translateY(-2px); background: var(--panel);
+    }
+    .disease-card-name {
+      font-size: 15px; font-weight: 600; color: var(--accent-2);
+      margin-bottom: 6px;
+    }
+    .disease-card-meta { font-size: 12px; color: var(--muted); line-height: 1.5; }
+    .disease-card-symptoms { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 8px; }
+    .symptom-tag {
+      background: #fff7ed; color: #ea580c;
+      padding: 2px 7px; border-radius: 12px; font-size: 11px;
+    }
+    .loading-grid { display: flex; justify-content: center; padding: 40px; color: var(--muted); font-size: 14px; }
+    .empty-grid { text-align: center; padding: 60px 20px; color: var(--muted); font-size: 14px; }
+
+    /* Pagination */
+    .pagination {
+      display: flex; justify-content: center; align-items: center; gap: 8px;
+      padding: 8px 0;
+    }
+    .page-btn {
+      min-width: 34px; height: 34px; border-radius: var(--radius-sm);
+      border: 1px solid var(--line); background: var(--panel);
+      color: var(--text); font-size: 13px; cursor: pointer;
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 0 8px; font-family: inherit;
+      transition: all 150ms ease;
+    }
+    .page-btn:hover { border-color: var(--sky-400); color: var(--accent); }
+    .page-btn.active { background: var(--accent); border-color: var(--accent); color: white; font-weight: 600; }
+    .page-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+    /* ── Disease detail modal ── */
+    .modal-overlay {
+      position: fixed; inset: 0; background: rgba(15, 42, 74, 0.45);
+      z-index: 200; display: flex; align-items: center; justify-content: center;
+      padding: 20px; opacity: 0; pointer-events: none;
+      transition: opacity 250ms ease;
+    }
+    .modal-overlay.open { opacity: 1; pointer-events: all; }
+    .modal {
+      background: var(--panel); border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-lg);
+      width: 100%; max-width: 540px; max-height: 85vh; overflow-y: auto;
+      transform: translateY(20px) scale(0.97);
+      transition: transform 250ms ease;
+    }
+    .modal-overlay.open .modal { transform: translateY(0) scale(1); }
+    .modal-header {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 18px 20px; border-bottom: 1px solid var(--line);
+      position: sticky; top: 0; background: var(--panel); z-index: 1;
+    }
+    .modal-title { font-size: 17px; font-weight: 700; color: var(--accent-2); }
+    .modal-close {
+      width: 30px; height: 30px; border-radius: 50%; border: none;
+      background: var(--sky-50); color: var(--muted);
+      cursor: pointer; display: flex; align-items: center; justify-content: center;
+      font-size: 18px; line-height: 1; transition: all 150ms ease;
+    }
+    .modal-close:hover { background: var(--sky-100); color: var(--accent); }
+    .modal-body { padding: 20px; display: flex; flex-direction: column; gap: 18px; }
+    .detail-section {}
+    .detail-section-title {
+      display: flex; align-items: center; gap: 7px;
+      font-size: 13px; font-weight: 700; color: var(--accent-2);
+      margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.05em;
+    }
+    .detail-section-title svg { width: 14px; height: 14px; }
+    .detail-desc { font-size: 14px; line-height: 1.7; color: var(--text); }
+    .tag-list { display: flex; flex-wrap: wrap; gap: 6px; }
+    .detail-tag {
+      display: inline-flex; align-items: center; gap: 4px;
+      padding: 4px 10px; border-radius: 20px; font-size: 13px;
+    }
+    .detail-tag.symptom { background: #fff7ed; color: #ea580c; }
+    .detail-tag.drug { background: #f0fdf4; color: #16a34a; }
+    .detail-tag.good-food { background: #fefce8; color: #a16207; }
+    .detail-tag.bad-food { background: #fef2f2; color: #dc2626; }
+    .detail-tag.check { background: #faf5ff; color: #7c3aed; }
+    .detail-tag.dept { background: var(--sky-100); color: var(--accent-2); }
+    .detail-tag.cause { background: #fff7ed; color: #b45309; }
+    .detail-tag.prevent { background: #f0fdf4; color: #15803d; }
+    .ask-link {
+      display: inline-flex; align-items: center; gap: 5px;
+      color: var(--accent); font-size: 13px; cursor: pointer;
+      text-decoration: underline; text-underline-offset: 2px;
+    }
+    .ask-link:hover { color: var(--accent-2); }
+    .modal-loading { display: flex; justify-content: center; padding: 40px; color: var(--muted); }
+
+    /* ── Graph page ── */
+    .graph-page-layout { display: flex; flex-direction: column; gap: 16px; flex: 1; }
+    .graph-toolbar {
+      background: var(--panel); border-radius: var(--radius-lg);
+      border: 1px solid var(--line); box-shadow: var(--shadow-sm);
+      padding: 14px 16px;
+      display: flex; gap: 12px; align-items: center; flex-wrap: wrap;
+    }
+    .graph-toolbar .search-input-wrap { max-width: 280px; }
+    .graph-type-filters { display: flex; gap: 6px; flex-wrap: wrap; }
+    .graph-full-area {
+      background: var(--panel); border-radius: var(--radius-lg);
+      border: 1px solid var(--line); box-shadow: var(--shadow-sm);
+      flex: 1; min-height: 500px;
+    }
+    #graphFullContainer { height: calc(100vh - 260px); min-height: 400px; }
+    .graph-legend {
+      display: flex; gap: 16px; flex-wrap: wrap;
+      padding: 10px 16px; border-top: 1px solid var(--line);
+    }
+    .legend-item { display: flex; align-items: center; gap: 5px; font-size: 12px; color: var(--muted); }
+    .legend-dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+    .graph-hint { font-size: 12px; color: var(--muted); }
+    .btn-refresh {
+      display: inline-flex; align-items: center; gap: 5px;
+      padding: 7px 12px; border-radius: var(--radius-sm);
+      border: 1px solid var(--line); background: var(--panel);
+      color: var(--muted); font-size: 13px; cursor: pointer;
+      font-family: inherit; transition: all 150ms ease;
+    }
+    .btn-refresh:hover { border-color: var(--sky-400); color: var(--accent); }
+    .btn-refresh svg { width: 13px; height: 13px; }
+
+    /* ── Responsive ── */
+    @media (max-width: 768px) {
+      .sidebar { display: none; }
+      .qa-right { display: none; }
+      .stats-row { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+  <div class="header-inner">
+    <a class="header-logo" href="/">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+      </svg>
+      <span class="header-logo-text">MedKG · 医疗知识图谱</span>
+    </a>
+    <div class="header-sep"></div>
+    <div class="stats-row" id="statsRow">
+      <span class="stat-chip"><span class="dot" style="background:#0284c7"></span><span class="val" id="statDisease">–</span> 疾病</span>
+      <span class="stat-chip"><span class="dot" style="background:#f97316"></span><span class="val" id="statSymptom">–</span> 症状</span>
+      <span class="stat-chip"><span class="dot" style="background:#22c55e"></span><span class="val" id="statDrug">–</span> 药品</span>
+      <span class="stat-chip"><span class="dot" style="background:#eab308"></span><span class="val" id="statFood">–</span> 食品</span>
+      <span class="stat-chip"><span class="dot" style="background:#a78bfa"></span><span class="val" id="statCheck">–</span> 检查</span>
+    </div>
+  </div>
+</header>
+
+<!-- Main -->
+<div class="main">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="sidebar-card">
+      <div class="sidebar-title">功能导航</div>
+      <div class="nav-item active" id="navAsk" onclick="switchPage('ask')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+        智能问答
+      </div>
+      <div class="nav-item" id="navGraph" onclick="switchPage('graph')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="6" y1="9" x2="6" y2="15"/><line x1="9" y1="18" x2="15" y2="18"/></svg>
+        图谱浏览
+      </div>
+      <div class="nav-item" id="navDisease" onclick="switchPage('disease')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        疾病百科
+      </div>
+    </div>
+
+    <div class="sidebar-card" id="exampleCard">
+      <div class="sidebar-title">示例问题</div>
+      <ul class="example-list">
+        <li onclick="goAsk('感冒有什么症状')"><span class="eq-icon">💬</span>感冒有什么症状</li>
+        <li onclick="goAsk('糖尿病不能吃什么')"><span class="eq-icon">💬</span>糖尿病不能吃什么</li>
+        <li onclick="goAsk('头痛可能是什么病')"><span class="eq-icon">💬</span>头痛可能是什么病</li>
+        <li onclick="goAsk('高血压怎么预防')"><span class="eq-icon">💬</span>高血压怎么预防</li>
+        <li onclick="goAsk('胃炎吃什么药')"><span class="eq-icon">💬</span>胃炎吃什么药</li>
+      </ul>
+    </div>
+  </aside>
+
+  <!-- ══ Page: 智能问答 ══ -->
+  <div class="page active" id="pageAsk">
+    <div class="qa-layout">
+      <div class="qa-left">
+        <!-- 问答输入卡片 -->
+        <div class="card">
+          <div class="card-header">
+            <div class="card-icon blue">
+              <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <div class="card-title">智能问答</div>
+          </div>
+          <div class="card-body">
+            <div class="qa-input-wrap">
+              <textarea id="questionInput" class="qa-textarea"
+                placeholder="输入疾病或症状相关问题，如：&#10;• 感冒有什么症状&#10;• 糖尿病的病因是什么&#10;• 高血压应该怎么预防"
+              ></textarea>
+              <div class="qa-toolbar">
+                <div class="qa-tips">按 Ctrl+Enter 快捷提问</div>
+                <div style="display:flex;align-items:center;gap:10px;">
+                  <span class="status-text" id="statusText"></span>
+                  <button class="btn-ask" id="askBtn" onclick="askQuestion()">
+                    <svg viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                    提问
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 答案卡片 -->
+        <div class="card">
+          <div class="card-header">
+            <div class="card-icon orange">
+              <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            </div>
+            <div class="card-title">回答结果</div>
+          </div>
+          <div class="card-body" id="answerBody">
+            <div class="answer-empty">👋 输入问题，获取基于知识图谱的智能回答</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 右侧图谱预览 -->
+      <div class="qa-right">
+        <div class="card">
+          <div class="card-header">
+            <div class="card-icon green">
+              <svg viewBox="0 0 24 24"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="6" y1="9" x2="6" y2="15"/><line x1="9" y1="18" x2="15" y2="18"/></svg>
+            </div>
+            <div class="card-title">关联图谱</div>
+          </div>
+          <div id="graphContainer">
+            <div class="graph-empty" id="graphEmpty">提问后自动生成关联图谱</div>
+            <svg id="graphSvg"></svg>
+          </div>
+          <div class="graph-controls">
+            <button class="graph-filter-btn active" onclick="filterGraph('all', this)">全部</button>
+            <button class="graph-filter-btn" onclick="filterGraph('disease', this)">
+              <span class="dot" style="background:#0284c7"></span>疾病
+            </button>
+            <button class="graph-filter-btn" onclick="filterGraph('symptom', this)">
+              <span class="dot" style="background:#f97316"></span>症状
+            </button>
+            <button class="graph-filter-btn" onclick="filterGraph('drug', this)">
+              <span class="dot" style="background:#22c55e"></span>药品
+            </button>
+            <button class="graph-filter-btn" onclick="filterGraph('food', this)">
+              <span class="dot" style="background:#eab308"></span>食品
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ Page: 图谱浏览 ══ -->
+  <div class="page" id="pageGraph">
+    <div class="graph-page-layout">
+      <div class="graph-toolbar">
+        <div class="search-input-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input class="search-input" id="graphSearchInput" placeholder="输入疾病/症状/药品名称…" onkeydown="if(event.key==='Enter')searchGraph()">
+        </div>
+        <button class="btn-ask" onclick="searchGraph()">
+          <svg viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          搜索
+        </button>
+        <button class="btn-refresh" onclick="loadFullGraph()">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 .49-4.5"/></svg>
+          随机刷新
+        </button>
+        <span class="graph-hint" id="graphHint">拖拽节点调整布局 · 滚轮缩放</span>
+      </div>
+
+      <div class="graph-full-area">
+        <div id="graphFullContainer">
+          <svg id="graphFullSvg"></svg>
+        </div>
+        <div class="graph-legend">
+          <span class="legend-item"><span class="legend-dot" style="background:#0284c7"></span>疾病</span>
+          <span class="legend-item"><span class="legend-dot" style="background:#f97316"></span>症状</span>
+          <span class="legend-item"><span class="legend-dot" style="background:#22c55e"></span>药品</span>
+          <span class="legend-item"><span class="legend-dot" style="background:#eab308"></span>食品</span>
+          <span class="legend-item"><span class="legend-dot" style="background:#a78bfa"></span>检查</span>
+          <span class="legend-item"><span class="legend-dot" style="background:#94a3b8"></span>科室</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ Page: 疾病百科 ══ -->
+  <div class="page" id="pageDisease">
+    <div class="card">
+      <div class="card-header">
+        <div class="card-icon purple">
+          <svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        </div>
+        <div class="card-title">疾病百科</div>
+      </div>
+      <div class="card-body">
+        <div class="disease-search-bar">
+          <div class="search-input-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input class="search-input" id="diseaseSearchInput" placeholder="搜索疾病名称…" onkeydown="if(event.key==='Enter')searchDiseases()">
+          </div>
+          <button class="btn-ask" onclick="searchDiseases()">
+            <svg viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            搜索
+          </button>
+          <span class="page-info" id="diseasePageInfo"></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" style="flex:1;">
+      <div class="card-body">
+        <div class="disease-grid" id="diseaseGrid">
+          <div class="loading-grid">加载中…</div>
+        </div>
+        <div class="pagination" id="diseasePagination"></div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- Disease detail modal -->
+<div class="modal-overlay" id="diseaseModal" onclick="if(event.target===this)closeModal()">
+  <div class="modal" onclick="event.stopPropagation()">
+    <div class="modal-header">
+      <div class="modal-title" id="modalTitle">疾病详情</div>
+      <button class="modal-close" onclick="closeModal()">×</button>
+    </div>
+    <div class="modal-body" id="modalBody">
+      <div class="modal-loading">加载中…</div>
+    </div>
+  </div>
+</div>
+
+<!-- Graph tooltip -->
+<div class="graph-tooltip" id="graphTooltip"></div>
+
+<script>
+// ──────────────────────────────────────────
+// 全局状态
+// ──────────────────────────────────────────
+let currentPage = 'ask';
+let currentDiseasePage = 1;
+let currentDiseaseKeyword = '';
+let currentGraphData = null;
+let currentFilter = 'all';
+let currentFullGraphData = null;
+let miniSim = null;
+
+// ──────────────────────────────────────────
+// 页面切换
+// ──────────────────────────────────────────
+function switchPage(page) {
+  currentPage = page;
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.getElementById('page' + capitalize(page)).classList.add('active');
+  document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
+  document.getElementById('nav' + capitalize(page)).classList.add('active');
+
+  if (page === 'disease') loadDiseases(1);
+  if (page === 'graph') loadFullGraph();
+}
+function capitalize(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
+function goAsk(q) {
+  switchPage('ask');
+  document.getElementById('questionInput').value = q;
+}
+
+// ──────────────────────────────────────────
+// 加载统计数据
+// ──────────────────────────────────────────
+async function loadStats() {
+  try {
+    const r = await fetch('/api/stats');
+    const d = await r.json();
+    document.getElementById('statDisease').textContent = d.disease || 0;
+    document.getElementById('statSymptom').textContent = d.symptom || 0;
+    document.getElementById('statDrug').textContent = d.drug || 0;
+    document.getElementById('statFood').textContent = d.food || 0;
+    document.getElementById('statCheck').textContent = d.check || 0;
+  } catch(e) {}
+}
+loadStats();
+
+// ──────────────────────────────────────────
+// 智能问答
+// ──────────────────────────────────────────
+async function askQuestion() {
+  const q = document.getElementById('questionInput').value.trim();
+  if (!q) return;
+  const statusText = document.getElementById('statusText');
+  const btn = document.getElementById('askBtn');
+  statusText.textContent = '思考中…';
+  btn.disabled = true;
+
+  try {
+    const r = await fetch('/api/ask', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ question: q }),
+    });
+    const d = await r.json();
+
+    // 渲染答案
+    const body = document.getElementById('answerBody');
+    if (d.answer && d.answer !== '没能理解您的问题，我数据量有限。可以换一种更直接的问法。') {
+      const tags = [];
+      if (d.question_types && d.question_types.length) {
+        tags.push(...d.question_types.map(t => `<span class="tag tag-question">${t}</span>`));
+      }
+      if (d.entities) {
+        for (const [name, types] of Object.entries(d.entities)) {
+          const type = types[0] || 'disease';
+          tags.push(`<span class="tag tag-${type}">${name}</span>`);
+        }
+      }
+      const paras = d.answer.split('\n').filter(l => l.trim());
+      body.innerHTML = `
+        <div class="answer-meta">${tags.join('')}</div>
+        <div class="answer-body">${paras.map(p => `<p>${p}</p>`).join('')}</div>
+      `;
+    } else {
+      body.innerHTML = `<div class="answer-empty">🤔 ${d.answer}</div>`;
+    }
+
+    // 渲染右侧图谱
+    if (d.graph && d.graph.nodes && d.graph.nodes.length > 0) {
+      currentGraphData = d.graph;
+      currentFilter = 'all';
+      renderMiniGraph(d.graph);
+      document.getElementById('graphEmpty').style.display = 'none';
+      document.getElementById('graphSvg').style.display = 'block';
+    } else {
+      document.getElementById('graphEmpty').style.display = 'flex';
+      document.getElementById('graphSvg').style.display = 'none';
+    }
+
+    statusText.textContent = '';
+  } catch(e) {
+    statusText.textContent = '请求失败';
+  } finally {
+    btn.disabled = false;
+  }
+}
+
+// Ctrl+Enter 快捷提问
+document.getElementById('questionInput').addEventListener('keydown', e => {
+  if (e.ctrlKey && e.key === 'Enter') askQuestion();
+});
+
+// ──────────────────────────────────────────
+// D3 图谱渲染（右侧迷你版）
+// ──────────────────────────────────────────
+const GROUP_COLORS = {
+  disease: '#0284c7', symptom: '#f97316',
+  drug: '#22c55e', food: '#eab308', check: '#a78bfa', department: '#94a3b8'
+};
+
+function getRadius(group) {
+  return group === 'disease' ? 22 : 16;
+}
+
+function renderMiniGraph(data) {
+  if (miniSim) { miniSim.stop(); miniSim = null; }
+
+  const svg = d3.select('#graphSvg');
+  svg.selectAll('*').remove();
+
+  const container = document.getElementById('graphContainer');
+  const W = container.clientWidth || 320;
+  const H = container.clientHeight || 320;
+
+  svg.attr('viewBox', `0 0 ${W} ${H}`);
+
+  const filtered = filterData(data, currentFilter);
+  if (!filtered.nodes || filtered.nodes.length === 0) return;
+
+  filtered.nodes.forEach((n) => {
+    n.x = W / 2 + (Math.random() - 0.5) * 40;
+    n.y = H / 2 + (Math.random() - 0.5) * 40;
+  });
+
+  miniSim = d3.forceSimulation(filtered.nodes)
+    .force('link', d3.forceLink(filtered.edges).id(d => d.id).distance(60).strength(0.5))
+    .force('charge', d3.forceManyBody().strength(-180))
+    .force('center', d3.forceCenter(W / 2, H / 2))
+    .force('collision', d3.forceCollide().radius(d => getRadius(d.group) + 8));
+
+  const link = svg.append('g')
+    .selectAll('line').data(filtered.edges).join('line')
+    .attr('class', 'link')
+    .attr('stroke', '#cce4f7').attr('stroke-width', 1.5);
+
+  const node = svg.append('g')
+    .selectAll('g').data(filtered.nodes).join('g')
+    .attr('class', 'node')
+    .call(drag(miniSim));
+
+  node.append('circle')
+    .attr('r', d => getRadius(d.group))
+    .attr('fill', d => GROUP_COLORS[d.group] || '#94a3b8');
+
+  node.append('text')
+    .text(d => d.label.length > 6 ? d.label.slice(0, 5) + '…' : d.label)
+    .attr('text-anchor', 'middle').attr('dy', d => getRadius(d.group) + 12);
+
+  node.on('mouseover', (event, d) => showTooltip(event, d.label))
+     .on('mouseout', hideTooltip)
+     .on('click', (event, d) => {
+       document.getElementById('graphSearchInput').value = d.label;
+       switchPage('graph');
+       searchGraph();
+     });
+
+  miniSim.on('tick', () => {
+    link.attr('x1', d => d.source.x).attr('y1', d => d.source.y)
+        .attr('x2', d => d.target.x).attr('y2', d => d.target.y);
+    node.attr('transform', d => `translate(${d.x},${d.y})`);
+  });
+}
+
+function filterData(data, type) {
+  if (type === 'all') return data;
+  return {
+    nodes: data.nodes.filter(n => n.group === type),
+    edges: data.edges.filter(e => {
+      const src = data.nodes.find(n => n.id === e.source || n.id === e.source?.id);
+      const tgt = data.nodes.find(n => n.id === e.target || n.id === e.target?.id);
+      return src && tgt && (src.group === type || tgt.group === type);
+    })
+  };
+}
+
+function filterGraph(type, btn) {
+  currentFilter = type;
+  document.querySelectorAll('.graph-controls .graph-filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  if (currentGraphData) renderMiniGraph(currentGraphData);
+}
+
+// ──────────────────────────────────────────
+// D3 图谱渲染（完整版）
+// ──────────────────────────────────────────
+let fullSim = null;
+
+async function loadFullGraph(keyword) {
+  const hint = document.getElementById('graphHint');
+  hint.textContent = '加载中…';
+  const svg = d3.select('#graphFullSvg');
+  svg.selectAll('*').remove();
+
+  try {
+    const url = keyword
+      ? `/api/graph?keyword=${encodeURIComponent(keyword)}&limit=80`
+      : '/api/graph?limit=60';
+    const r = await fetch(url);
+    const data = await r.json();
+    currentFullGraphData = data;
+
+    const container = document.getElementById('graphFullContainer');
+    const W = container.clientWidth || 800;
+    const H = container.clientHeight || 500;
+
+    svg.attr('viewBox', `0 0 ${W} ${H}`);
+
+    if (!data.nodes || data.nodes.length === 0) {
+      hint.textContent = '未找到相关节点，请尝试其他关键词';
+      return;
+    }
+    hint.textContent = `共 ${data.nodes.length} 个节点 · ${data.edges.length} 条关系  |  拖拽节点调整布局 · 滚轮缩放`;
+
+    fullSim = d3.forceSimulation(data.nodes)
+      .force('link', d3.forceLink(data.edges).id(d => d.id).distance(70).strength(0.4))
+      .force('charge', d3.forceManyBody().strength(-220))
+      .force('center', d3.forceCenter(W / 2, H / 2))
+      .force('collision', d3.forceCollide().radius(d => getRadius(d.group) + 12));
+
+    const zoom = d3.zoom()
+      .scaleExtent([0.3, 3])
+      .on('zoom', e => svg.select('g.graph-inner').attr('transform', e.transform));
+  svg.call(zoom);
+
+    const g = svg.append('g').attr('class', 'graph-inner');
+
+    const link = g.append('g').selectAll('line')
+      .data(data.edges).join('line')
+      .attr('class', 'link')
+      .attr('stroke', '#cce4f7').attr('stroke-width', 1.5);
+
+    const linkLabel = g.append('g').selectAll('text')
+      .data(data.edges).join('text')
+      .attr('class', 'link-label')
+      .attr('text-anchor', 'middle')
+      .text(d => d.label || '');
+
+    const node = g.append('g').selectAll('g')
+      .data(data.nodes).join('g')
+      .attr('class', 'node')
+      .call(drag(fullSim));
+
+    node.append('circle')
+      .attr('r', d => getRadius(d.group))
+      .attr('fill', d => GROUP_COLORS[d.group] || '#94a3b8');
+
+    node.append('text')
+      .text(d => d.label.length > 8 ? d.label.slice(0, 7) + '…' : d.label)
+      .attr('text-anchor', 'middle').attr('dy', d => getRadius(d.group) + 14);
+
+    node.on('mouseover', (event, d) => {
+      showTooltip(event, `${d.group === 'disease' ? '疾病' : d.group === 'symptom' ? '症状' : d.group === 'drug' ? '药品' : d.group === 'food' ? '食品' : '检查'}: ${d.label}`);
+      // 高亮关联边
+      link.attr('stroke-opacity', e =>
+        e.source.id === d.id || e.target.id === d.id ? 1 : 0.1
+      );
+      linkLabel.attr('fill-opacity', e =>
+        e.source.id === d.id || e.target.id === d.id ? 1 : 0.1
+      );
+    }).on('mouseout', () => {
+      hideTooltip();
+      link.attr('stroke-opacity', 0.5);
+      linkLabel.attr('fill-opacity', 1);
+    }).on('click', (event, d) => {
+      // 点击节点 → 展开详情或跳问答
+      if (d.group === 'disease') {
+        switchPage('disease');
+        document.getElementById('diseaseSearchInput').value = d.label;
+        searchDiseases();
+      } else {
+        switchPage('ask');
+        document.getElementById('questionInput').value = d.label;
+      }
+    });
+
+    fullSim.on('tick', () => {
+      link.attr('x1', d => d.source.x).attr('y1', d => d.source.y)
+          .attr('x2', d => d.target.x).attr('y2', d => d.target.y);
+      linkLabel.attr('x', d => (d.source.x + d.target.x) / 2)
+                .attr('y', d => (d.source.y + d.target.y) / 2);
+      node.attr('transform', d => `translate(${d.x},${d.y})`);
+    });
+
+  } catch(e) {
+    hint.textContent = '加载失败，请检查网络';
+  }
+}
+
+function searchGraph() {
+  const kw = document.getElementById('graphSearchInput').value.trim();
+  loadFullGraph(kw);
+}
+
+// ──────────────────────────────────────────
+// 拖拽行为
+// ──────────────────────────────────────────
+function drag(sim) {
+  return d3.drag()
+    .on('start', (event, d) => {
+      if (!event.active) sim.alphaTarget(0.3).restart();
+      d.fx = d.x; d.fy = d.y;
+    })
+    .on('drag', (event, d) => { d.fx = event.x; d.fy = event.y; })
+    .on('end', (event, d) => {
+      if (!event.active) sim.alphaTarget(0);
+      d.fx = null; d.fy = null;
+    });
+}
+
+// ──────────────────────────────────────────
+// Tooltip
+// ──────────────────────────────────────────
+const tooltip = document.getElementById('graphTooltip');
+function showTooltip(event, text) {
+  tooltip.textContent = text;
+  tooltip.style.left = (event.clientX + 12) + 'px';
+  tooltip.style.top = (event.clientY - 28) + 'px';
+  tooltip.classList.add('visible');
+}
+function hideTooltip() { tooltip.classList.remove('visible'); }
+
+// ──────────────────────────────────────────
+// 疾病百科
+// ──────────────────────────────────────────
+async function loadDiseases(page) {
+  currentDiseasePage = page;
+  const grid = document.getElementById('diseaseGrid');
+  const info = document.getElementById('diseasePageInfo');
+  grid.innerHTML = '<div class="loading-grid">加载中…</div>';
+
+  try {
+    const kw = currentDiseaseKeyword;
+    const url = `/api/diseases?page=${page}&page_size=12${kw ? '&keyword=' + encodeURIComponent(kw) : ''}`;
+    const r = await fetch(url);
+    const d = await r.json();
+
+    if (!d.items || d.items.length === 0) {
+      grid.innerHTML = '<div class="empty-grid">没有找到匹配的疾病</div>';
+      info.textContent = '';
+      return;
+    }
+
+    const total = d.total;
+    const totalPages = Math.ceil(total / d.page_size);
+    info.textContent = `共 ${total} 种疾病`;
+
+    // 加载每个疾病的前3个症状
+    const symptomMap = {};
+    for (const name of d.items) {
+      try {
+        const dr = await fetch(`/api/disease/${encodeURIComponent(name)}`);
+        const dd = await dr.json();
+        symptomMap[name] = (dd.symptoms || []).slice(0, 3);
+      } catch(e) {}
+    }
+
+    grid.innerHTML = d.items.map(name => {
+      const syms = symptomMap[name] || [];
+      return `
+        <div class="disease-card" onclick="openDiseaseModal('${name.replace(/'/g, "\\'")}')">
+          <div class="disease-card-name">${name}</div>
+          <div class="disease-card-symptoms">
+            ${syms.map(s => `<span class="symptom-tag">${s}</span>`).join('')}
+            ${syms.length === 0 ? '<span class="disease-card-meta">点击查看详情</span>' : ''}
+          </div>
+        </div>
+      `;
+    }).join('');
+
+    renderPagination(totalPages, page);
+
+  } catch(e) {
+    grid.innerHTML = '<div class="empty-grid">加载失败</div>';
+  }
+}
+
+function searchDiseases() {
+  currentDiseaseKeyword = document.getElementById('diseaseSearchInput').value.trim();
+  loadDiseases(1);
+}
+
+function renderPagination(total, current) {
+  const el = document.getElementById('diseasePagination');
+  if (total <= 1) { el.innerHTML = ''; return; }
+  let html = '';
+  html += `<button class="page-btn" ${current === 1 ? 'disabled' : ''} onclick="loadDiseases(${current - 1})">‹</button>`;
+  const range = [];
+  for (let i = Math.max(1, current - 2); i <= Math.min(total, current + 2); i++) range.push(i);
+  if (range[0] > 1) { html += `<button class="page-btn" onclick="loadDiseases(1)">1</button>`; if (range[0] > 2) html += `<span style="color:var(--muted)">…</span>`; }
+  range.forEach(i => { html += `<button class="page-btn ${i === current ? 'active' : ''}" onclick="loadDiseases(${i})">${i}</button>`; });
+  if (range[range.length - 1] < total) { if (range[range.length - 1] < total - 1) html += `<span style="color:var(--muted)">…</span>`; html += `<button class="page-btn" onclick="loadDiseases(${total})">${total}</button>`; }
+  html += `<button class="page-btn" ${current === total ? 'disabled' : ''} onclick="loadDiseases(${current + 1})">›</button>`;
+  el.innerHTML = html;
+}
+
+// ──────────────────────────────────────────
+// 疾病详情弹窗
+// ──────────────────────────────────────────
+async function openDiseaseModal(name) {
+  const modal = document.getElementById('diseaseModal');
+  const body = document.getElementById('modalBody');
+  const title = document.getElementById('modalTitle');
+  title.textContent = name;
+  body.innerHTML = '<div class="modal-loading">加载中…</div>';
+  modal.classList.add('open');
+
+  try {
+    const r = await fetch(`/api/disease/${encodeURIComponent(name)}`);
+    const d = await r.json();
+
+    if (d.error) { body.innerHTML = '<div style="padding:20px;color:var(--muted)">加载失败</div>'; return; }
+
+    body.innerHTML = `
+      ${d.desc && d.desc !== '暂无描述' ? `<div class="detail-section">
+        <div class="detail-section-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/></svg>疾病简介</div>
+        <div class="detail-desc">${d.desc}</div>
+      </div>` : ''}
+
+      ${d.departments && d.departments.length ? `<div class="detail-section">
+        <div class="detail-section-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>所属科室</div>
+        <div class="tag-list">${d.departments.map(s => `<span class="detail-tag dept">${s}</span>`).join('')}</div>
+      </div>` : ''}
+
+      ${d.symptoms && d.symptoms.length ? `<div class="detail-section">
+        <div class="detail-section-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>典型症状</div>
+        <div class="tag-list">${d.symptoms.map(s => `<span class="detail-tag symptom">${s}</span>`).join('')}</div>
+        <div style="margin-top:8px;"><span class="ask-link" onclick="goAskFromModal('${d.symptoms[0]}可能是什么病')">→ 查相关疾病</span></div>
+      </div>` : ''}
+
+      ${d.acompany_with && d.acompany_with.length ? `<div class="detail-section">
+        <div class="detail-section-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="12" r="1"/><circle cx="15" cy="12" r="1"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="9" y1="16" x2="15" y2="16"/></svg>伴随症状</div>
+        <div class="tag-list">${d.acompany_with.map(s => `<span class="detail-tag symptom">${s}</span>`).join('')}</div>
+      </div>` : ''}
+
+      ${d.drugs && d.drugs.length ? `<div class="detail-section">
+        <div class="detail-section-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.5 20.5L3.5 13.5a4.95 4.95 0 1 1 7-7l7 7a4.95 4.95 0 0 1-7 7z"/><path d="M8.5 8.5l7 7"/></svg>推荐药品</div>
+        <div class="tag-list">${d.drugs.map(s => `<span class="detail-tag drug">${s}</span>`).join('')}</div>
+      </div>` : ''}
+
+      ${d.good_foods && d.good_foods.length ? `<div class="detail-section">
+        <div class="detail-section-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>推荐饮食</div>
+        <div class="tag-list">${d.good_foods.map(s => `<span class="detail-tag good-food">${s}</span>`).join('')}</div>
+      </div>` : ''}
+
+      ${d.bad_foods && d.bad_foods.length ? `<div class="detail-section">
+        <div class="detail-section-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="4.93" y1="4.93" x2="19.07" y2="19.07"/></svg>忌口食物</div>
+        <div class="tag-list">${d.bad_foods.map(s => `<span class="detail-tag bad-food">${s}</span>`).join('')}</div>
+      </div>` : ''}
+
+      ${d.checks && d.checks.length ? `<div class="detail-section">
+        <div class="detail-section-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>相关检查</div>
+        <div class="tag-list">${d.checks.map(s => `<span class="detail-tag check">${s}</span>`).join('')}</div>
+      </div>` : ''}
+
+      ${d.causes && d.causes.length ? `<div class="detail-section">
+        <div class="detail-section-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>致病原因</div>
+        <div class="tag-list">${d.causes.map(s => `<span class="detail-tag cause">${s}</span>`).join('')}</div>
+      </div>` : ''}
+
+      ${d.prevents && d.prevents.length ? `<div class="detail-section">
+        <div class="detail-section-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>预防建议</div>
+        <div class="tag-list">${d.prevents.map(s => `<span class="detail-tag prevent">${s}</span>`).join('')}</div>
+      </div>` : ''}
+    `;
+  } catch(e) {
+    body.innerHTML = '<div style="padding:20px;color:var(--muted)">加载失败</div>';
+  }
+}
+
+function closeModal() {
+  document.getElementById('diseaseModal').classList.remove('open');
+}
+function goAskFromModal(q) {
+  closeModal();
+  switchPage('ask');
+  document.getElementById('questionInput').value = q;
+}
+
+// ESC 关闭弹窗
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+</script>
+</body>
+</html>

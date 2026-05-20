@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+  width="800" height="640" viewBox="0 0 800 640">
+<rect width="100%" height="100%" fill="white"/>
+<text x="400" y="28" text-anchor="middle" font-size="16" font-family="SimHei, "Microsoft YaHei", sans-serif" font-weight="bold" fill="black">图3.3  问答主流程图</text>
+
+<circle cx="400.0" cy="45" r="8" fill="black"/>
+<marker id="arr_400.0_53_400.0_75" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="400.0" y1="53" x2="400.0" y2="75" stroke="black" stroke-width="1.5" marker-end="url(#arr_400.0_53_400.0_75)"/>
+<rect x="280.0" y="75" width="240" height="40" fill="white" stroke="black" stroke-width="1.5" rx="4"/>
+<text x="400.0" y="100" text-anchor="middle" font-size="12" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black">用户输入自然语言问题</text>
+<marker id="arr_400.0_115_400.0_135" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="400.0" y1="115" x2="400.0" y2="135" stroke="black" stroke-width="1.5" marker-end="url(#arr_400.0_115_400.0_135)"/>
+<rect x="280.0" y="135" width="240" height="40" fill="white" stroke="black" stroke-width="1.5" rx="4"/>
+<text x="400.0" y="160" text-anchor="middle" font-size="12" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black">Aho-Corasick 实体识别</text>
+<marker id="arr_400.0_175_400.0_195" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="400.0" y1="175" x2="400.0" y2="195" stroke="black" stroke-width="1.5" marker-end="url(#arr_400.0_175_400.0_195)"/>
+<rect x="280.0" y="195" width="240" height="40" fill="white" stroke="black" stroke-width="1.5" rx="4"/>
+<text x="400.0" y="220" text-anchor="middle" font-size="12" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black">意图分类（关键词匹配）</text>
+<marker id="arr_400.0_235_400.0_255" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="400.0" y1="235" x2="400.0" y2="255" stroke="black" stroke-width="1.5" marker-end="url(#arr_400.0_235_400.0_255)"/>
+<polygon points="400.0,255.0 460.0,285.0 400.0,315.0 340.0,285.0" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="400.0" y="281.4" text-anchor="middle" font-size="11" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black"><tspan x="400.0" dy="0">识别</tspan><tspan x="400.0" dy="13.2">成功？</tspan></text>
+<marker id="arr_460.0_285_540.0_285" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="460.0" y1="285" x2="540.0" y2="285" stroke="black" stroke-width="1.5" marker-end="url(#arr_460.0_285_540.0_285)"/><text x="508.0" y="289.0" text-anchor="start" font-size="11" fill="#555555" font-family="SimHei, "Microsoft YaHei", sans-serif">是</text>
+<rect x="540.0" y="265" width="160" height="40" fill="white" stroke="black" stroke-width="1.2" rx="4"/>
+<text x="620.0" y="290" text-anchor="middle" font-size="11" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black">生成Cypher查询</text>
+<marker id="arr_700.0_285_700.0_355" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="700.0" y1="285" x2="700.0" y2="355" stroke="black" stroke-width="1.5" marker-end="url(#arr_700.0_285_700.0_355)"/>
+<marker id="arr_340.0_285_260.0_285" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="340.0" y1="285" x2="260.0" y2="285" stroke="black" stroke-width="1.5" marker-end="url(#arr_340.0_285_260.0_285)"/><text x="300.0" y="279.0" text-anchor="middle" font-size="11" fill="#555555" font-family="SimHei, "Microsoft YaHei", sans-serif">否</text>
+<rect x="100.0" y="265" width="160" height="40" fill="white" stroke="black" stroke-width="1.2" rx="4"/>
+<text x="180.0" y="290" text-anchor="middle" font-size="11" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black">提示：无法理解问题</text>
+<marker id="arr_180.0_305_180.0_345" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="180.0" y1="305" x2="180.0" y2="345" stroke="black" stroke-width="1.5" marker-end="url(#arr_180.0_305_180.0_345)"/>
+<rect x="540.0" y="355" width="160" height="40" fill="white" stroke="black" stroke-width="1.2" rx="4"/>
+<text x="620.0" y="380" text-anchor="middle" font-size="11" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black">Neo4j执行查询</text>
+<marker id="arr_620.0_395_620.0_415" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="620.0" y1="395" x2="620.0" y2="415" stroke="black" stroke-width="1.5" marker-end="url(#arr_620.0_395_620.0_415)"/>
+<rect x="540.0" y="415" width="160" height="40" fill="white" stroke="black" stroke-width="1.2" rx="4"/>
+<text x="620.0" y="440" text-anchor="middle" font-size="11" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black">格式化答案</text>
+<marker id="arr_620.0_455_620.0_475" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="620.0" y1="455" x2="620.0" y2="475" stroke="black" stroke-width="1.5" marker-end="url(#arr_620.0_455_620.0_475)"/>
+<rect x="280.0" y="475" width="240" height="40" fill="white" stroke="black" stroke-width="1.5" rx="4"/>
+<text x="400.0" y="500" text-anchor="middle" font-size="12" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black">返回答案+图谱可视化</text>
+<marker id="arr_400.0_515_400.0_535" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="400.0" y1="515" x2="400.0" y2="535" stroke="black" stroke-width="1.5" marker-end="url(#arr_400.0_515_400.0_535)"/>
+<circle cx="400.0" cy="543" r="8" fill="black"/>
+<marker id="arr_180.0_345_180.0_395" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="180.0" y1="345" x2="180.0" y2="395" stroke="black" stroke-width="1.5" marker-end="url(#arr_180.0_345_180.0_395)"/><text x="188.0" y="374.0" text-anchor="start" font-size="11" fill="#555555" font-family="SimHei, "Microsoft YaHei", sans-serif">结束</text>
+<rect x="100.0" y="395" width="160" height="40" fill="white" stroke="black" stroke-width="1.2" rx="4"/>
+<text x="180.0" y="420" text-anchor="middle" font-size="11" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black">返回提示信息</text>
+<marker id="arr_180.0_435_180.0_455" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="180.0" y1="435" x2="180.0" y2="455" stroke="black" stroke-width="1.5" marker-end="url(#arr_180.0_435_180.0_455)"/>
+<marker id="arr_180.0_455_280.0_475" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="180.0" y1="455" x2="280.0" y2="475" stroke="black" stroke-width="1.5" marker-end="url(#arr_180.0_455_280.0_475)"/>
+</svg>

@@ -1,0 +1,54 @@
+%% 图3.5.3 疾病详情查询活动图
+%% 风格：纯白底，黑色边框矩形，黑色文字
+
+%%{
+  init: {
+    "theme": "base",
+    "themeVariables": {
+      "primaryColor": "#FFFFFF",
+      "primaryTextColor": "#000000",
+      "primaryBorderColor": "#000000",
+      "lineColor": "#000000",
+      "secondaryColor": "#FFFFFF",
+      "tertiaryColor": "#FFFFFF",
+      "fillType": "none"
+    },
+    "flowchart": {
+      "curve": "linear",
+      "padding": 15
+    }
+  }
+}%%
+
+flowchart TB
+    A1( )
+    A1 --> B1["选择搜索方式"]
+
+    B1 --> C1["字母索引导航"]
+    B1 --> D1["关键词搜索疾病"]
+
+    C1 --> E1["展示该字母疾病列表"]
+    D1 --> F1["Cypher模糊匹配查询"]
+
+    E1 --> G1["选择目标疾病"]
+    F1 --> H1{"查询结果?"}
+
+    G1 --> I1["展示疾病卡片"]
+    H1 -->|"找到"| I1
+    H1 -->|"未找到"| J1["提示未找到该疾病"]
+
+    I1 --> K1["点击疾病卡片<br/>查询疾病完整属性<br/>[Neo4j全属性查询]"]
+
+    J1 --> L1["返回重新搜索"]
+
+    K1 --> M1["渲染疾病详情页"]
+
+    M1 --> N1{"返回列表?"}
+
+    N1 -->|"是"| B1
+    N1 -->|"否"| O1( )
+
+    style A1 fill:#000000,stroke:#000000
+    style O1 fill:#000000,stroke:#000000
+    style H1 fill:#FFFFFF,stroke:#000000,stroke-width:2
+    style N1 fill:#FFFFFF,stroke:#000000,stroke-width:2

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="8.0" viewBox="0 0 16 8.0">
+<rect width="100%" height="100%" fill="white"/>
+<circle cx="8.00" cy="0.50" r="0.16" fill="black"/>
+<marker id="M1" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="8.00" y1="0.34" x2="8.00" y2="0.72" stroke="black" stroke-width="1.2" marker-end="url(#M1)"/>
+<rect x="6.90" y="0.46" width="2.20" height="0.52" rx="0.08" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="8.00" y="0.72" text-anchor="middle" dominant-baseline="middle" font-size="10" fill="black" font-family="Microsoft YaHei, SimHei, sans-serif"><tspan dy="0.0" x="8.00">输入问题</tspan></text>
+<marker id="M2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="8.00" y1="0.98" x2="8.00" y2="1.39" stroke="black" stroke-width="1.2" marker-end="url(#M2)"/>
+<rect x="6.90" y="1.28" width="2.20" height="0.52" rx="0.08" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="8.00" y="1.54" text-anchor="middle" dominant-baseline="middle" font-size="10" fill="black" font-family="Microsoft YaHei, SimHei, sans-serif"><tspan dy="0.0" x="8.00">Ajax发送请求 POST /api/ask</tspan></text>
+<marker id="M3" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="8.00" y1="1.80" x2="8.00" y2="2.21" stroke="black" stroke-width="1.2" marker-end="url(#M3)"/>
+<rect x="6.90" y="2.10" width="2.20" height="0.52" rx="0.08" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="8.00" y="2.36" text-anchor="middle" dominant-baseline="middle" font-size="10" fill="black" font-family="Microsoft YaHei, SimHei, sans-serif"><tspan dy="0.0" x="8.00">AC自动机实体识别 [问题分类器]</tspan></text>
+<marker id="M4" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="8.00" y1="2.62" x2="8.00" y2="3.03" stroke="black" stroke-width="1.2" marker-end="url(#M4)"/>
+<rect x="6.90" y="2.92" width="2.20" height="0.52" rx="0.08" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="8.00" y="3.18" text-anchor="middle" dominant-baseline="middle" font-size="10" fill="black" font-family="Microsoft YaHei, SimHei, sans-serif"><tspan dy="0.0" x="8.00">特征词意图分类 [问题分类器]</tspan></text>
+<marker id="M5" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="8.00" y1="3.44" x2="8.00" y2="3.85" stroke="black" stroke-width="1.2" marker-end="url(#M5)"/>
+<rect x="6.90" y="3.74" width="2.20" height="0.52" rx="0.08" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="8.00" y="4.00" text-anchor="middle" dominant-baseline="middle" font-size="10" fill="black" font-family="Microsoft YaHei, SimHei, sans-serif"><tspan dy="0.0" x="8.00">生成Cypher查询 [问题解析器]</tspan></text>
+<marker id="M6" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="8.00" y1="4.26" x2="8.00" y2="4.67" stroke="black" stroke-width="1.2" marker-end="url(#M6)"/>
+<rect x="6.90" y="4.56" width="2.20" height="0.52" rx="0.08" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="8.00" y="4.82" text-anchor="middle" dominant-baseline="middle" font-size="10" fill="black" font-family="Microsoft YaHei, SimHei, sans-serif"><tspan dy="0.0" x="8.00">Neo4j图数据库执行 [答案搜索器]</tspan></text>
+<marker id="M7" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="8.00" y1="5.08" x2="8.00" y2="5.49" stroke="black" stroke-width="1.2" marker-end="url(#M7)"/>
+<rect x="6.90" y="5.38" width="2.20" height="0.52" rx="0.08" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="8.00" y="5.64" text-anchor="middle" dominant-baseline="middle" font-size="10" fill="black" font-family="Microsoft YaHei, SimHei, sans-serif"><tspan dy="0.0" x="8.00">返回JSON结果</tspan></text>
+<marker id="M8" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="8.00" y1="5.90" x2="8.00" y2="6.31" stroke="black" stroke-width="1.2" marker-end="url(#M8)"/>
+<rect x="6.90" y="6.20" width="2.20" height="0.52" rx="0.08" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="8.00" y="6.46" text-anchor="middle" dominant-baseline="middle" font-size="10" fill="black" font-family="Microsoft YaHei, SimHei, sans-serif"><tspan dy="0.0" x="8.00">前端渲染答案 文本+ECharts图谱</tspan></text>
+<marker id="M9" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="8.00" y1="6.72" x2="8.00" y2="7.13" stroke="black" stroke-width="1.2" marker-end="url(#M9)"/>
+<marker id="M10" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="8.00" y1="7.53" x2="8.00" y2="7.70" stroke="black" stroke-width="1.2" marker-end="url(#M10)"/>
+<circle cx="8.00" cy="7.86" r="0.16" fill="black"/>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="6.9" viewBox="0 0 16 6.9">
+<rect width="100%" height="100%" fill="white"/>
+<circle cx="8.00" cy="0.50" r="0.16" fill="black"/>
+<marker id="M1" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="8.00" y1="0.34" x2="8.00" y2="0.72" stroke="black" stroke-width="1.2" marker-end="url(#M1)"/>
+<rect x="6.90" y="0.46" width="2.20" height="0.52" rx="0.08" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="8.00" y="0.72" text-anchor="middle" dominant-baseline="middle" font-size="10" fill="black" font-family="Microsoft YaHei, SimHei, sans-serif"><tspan dy="0.0" x="8.00">初始化图谱加载</tspan></text>
+<marker id="M2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="8.00" y1="0.98" x2="8.00" y2="1.39" stroke="black" stroke-width="1.2" marker-end="url(#M2)"/>
+<rect x="6.90" y="1.28" width="2.20" height="0.52" rx="0.08" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="8.00" y="1.54" text-anchor="middle" dominant-baseline="middle" font-size="10" fill="black" font-family="Microsoft YaHei, SimHei, sans-serif"><tspan dy="0.0" x="8.00">初始化图谱加载</tspan></text>
+<marker id="M3" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="8.00" y1="1.80" x2="8.00" y2="2.62" stroke="black" stroke-width="1.2" marker-end="url(#M3)"/>
+<polygon points="8.00,2.62 9.10,2.36 8.00,2.10 6.90,2.36" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="8.00" y="2.36" text-anchor="middle" dominant-baseline="middle" font-size="9" fill="black" font-family="Microsoft YaHei, SimHei, sans-serif"><tspan dy="-4.5" x="8.00">是否输入</tspan><tspan x="8.00" dy="10">关键词搜索?</tspan></text>
+<marker id="M4" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="5.36" y1="3.18" x2="6.90" y2="2.62" stroke="black" stroke-width="1.2" marker-end="url(#M4)"/><text x="6.13" y="2.72" text-anchor="middle" font-size="9" fill="black">是</text>
+<rect x="4.26" y="2.92" width="2.20" height="0.52" rx="0.08" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="5.36" y="3.18" text-anchor="middle" dominant-baseline="middle" font-size="10" fill="black" font-family="Microsoft YaHei, SimHei, sans-serif"><tspan dy="0.0" x="5.36">关键词Cypher查询</tspan></text>
+<marker id="M5" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="5.36" y1="2.92" x2="5.36" y2="4.26" stroke="black" stroke-width="1.2" marker-end="url(#M5)"/>
+<rect x="4.26" y="3.74" width="2.20" height="0.52" rx="0.08" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="5.36" y="4.00" text-anchor="middle" dominant-baseline="middle" font-size="10" fill="black" font-family="Microsoft YaHei, SimHei, sans-serif"><tspan dy="0.0" x="5.36">显示相关实体网络</tspan></text>
+<marker id="M6" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="5.36" y1="3.74" x2="5.36" y2="5.08" stroke="black" stroke-width="1.2" marker-end="url(#M6)"/>
+<rect x="4.26" y="4.56" width="2.20" height="0.52" rx="0.08" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="5.36" y="4.82" text-anchor="middle" dominant-baseline="middle" font-size="10" fill="black" font-family="Microsoft YaHei, SimHei, sans-serif"><tspan dy="0.0" x="5.36">点击查看节点详情</tspan></text>
+<marker id="M7" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="10.64" y1="3.18" x2="9.10" y2="2.62" stroke="black" stroke-width="1.2" marker-end="url(#M7)"/><text x="9.87" y="2.72" text-anchor="middle" font-size="9" fill="black">否</text>
+<rect x="9.54" y="2.92" width="2.20" height="0.52" rx="0.08" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="10.64" y="3.18" text-anchor="middle" dominant-baseline="middle" font-size="10" fill="black" font-family="Microsoft YaHei, SimHei, sans-serif"><tspan dy="-5.0" x="10.64">直接浏览图谱</tspan><tspan x="10.64" dy="11">拖拽/缩放</tspan></text>
+<marker id="M8" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="10.64" y1="2.92" x2="10.64" y2="4.26" stroke="black" stroke-width="1.2" marker-end="url(#M8)"/>
+<rect x="9.54" y="3.74" width="2.20" height="0.52" rx="0.08" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="10.64" y="4.00" text-anchor="middle" dominant-baseline="middle" font-size="10" fill="black" font-family="Microsoft YaHei, SimHei, sans-serif"><tspan dy="0.0" x="10.64">显示全量图谱网络</tspan></text>
+<marker id="M9" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="10.64" y1="3.74" x2="10.64" y2="5.08" stroke="black" stroke-width="1.2" marker-end="url(#M9)"/>
+<rect x="9.54" y="4.56" width="2.20" height="0.52" rx="0.08" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="10.64" y="4.82" text-anchor="middle" dominant-baseline="middle" font-size="10" fill="black" font-family="Microsoft YaHei, SimHei, sans-serif"><tspan dy="0.0" x="10.64">点击查看节点详情</tspan></text>
+<marker id="M10" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="5.36" y1="4.56" x2="5.36" y2="5.44" stroke="black" stroke-width="1.2" marker-end="url(#M10)"/>
+<marker id="M11" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="10.64" y1="4.56" x2="10.64" y2="5.44" stroke="black" stroke-width="1.2" marker-end="url(#M11)"/>
+<line x1="5.36" y1="5.38" x2="10.64" y2="5.38" stroke="black" stroke-width="1.2"/>
+<marker id="M12" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="8.00" y1="5.38" x2="8.00" y2="5.62" stroke="black" stroke-width="1.2" marker-end="url(#M12)"/>
+<rect x="6.90" y="6.18" width="2.20" height="0.52" rx="0.08" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="8.00" y="6.44" text-anchor="middle" dominant-baseline="middle" font-size="10" fill="black" font-family="Microsoft YaHei, SimHei, sans-serif"><tspan dy="0.0" x="8.00">查看节点详情页</tspan></text>
+<marker id="M13" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="8.00" y1="6.70" x2="8.00" y2="7.52" stroke="black" stroke-width="1.2" marker-end="url(#M13)"/>
+<polygon points="8.00,7.52 9.10,7.26 8.00,7.00 6.90,7.26" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="8.00" y="7.26" text-anchor="middle" dominant-baseline="middle" font-size="9" fill="black" font-family="Microsoft YaHei, SimHei, sans-serif"><tspan dy="-4.5" x="8.00">继续浏览</tspan><tspan x="8.00" dy="10">图谱?</tspan></text>
+<marker id="M14" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="9.10" y1="7.26" x2="9.20" y2="7.26" stroke="black" stroke-width="1.2" marker-end="url(#M14)"/><text x="9.15" y="7.08" text-anchor="middle" font-size="9" fill="black">是</text>
+<marker id="M15" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="9.20" y1="7.26" x2="9.20" y2="2.62" stroke="black" stroke-width="1.2" marker-end="url(#M15)"/>
+<marker id="M16" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="9.20" y1="2.62" x2="9.10" y2="2.62" stroke="black" stroke-width="1.2" marker-end="url(#M16)"/>
+<marker id="M17" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="9.10" y1="7.00" x2="9.20" y2="7.00" stroke="black" stroke-width="1.2" marker-end="url(#M17)"/><text x="9.15" y="6.82" text-anchor="middle" font-size="9" fill="black">否</text>
+<marker id="M18" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="9.20" y1="7.00" x2="9.20" y2="6.77" stroke="black" stroke-width="1.2" marker-end="url(#M18)"/>
+<circle cx="9.20" cy="6.77" r="0.16" fill="black"/>
+</svg>

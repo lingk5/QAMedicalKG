@@ -1,0 +1,331 @@
+文件: 全栈式网站自主开发技术发展_董泽曦.pdf
+页数: 6
+内容样本:
+第 期 无线互联科技
+年 月 ，
+全栈式网站自主开发技术发展
+董泽曦，查里斯 佩雷拉
+( 卡迪夫大学，威尔士 卡迪夫， )
+摘要:文章全面审视了全栈 开发中前端与后端技术的融合以及由技术规范变化带来的挑战，特别
+关注了 和 等现代前端框架以及 和 等实时通信技术的应
+用 通过案例分析和技术性能比较，探讨了这些技术优化数据交互并增强应用交互和性能的方式
+文章阐释了全栈开发人员采用模块化设计 服务导向架构以及持续集成和部署策略来应对前后端技
+术融合的挑战，提升开发效率并确保应用在技术不断演进的环境中保持竞争力，为开发者提供了技术
+趋势洞察和策略指导，推动了 应用的创新和发展
+关键词:全栈式网站;服务器与客户端;持续集成和部署;异步请求
+中图分类号: 文献标志码:
+引言 构， 用于设定页面的视觉风格， 则负责
+网站开发设计是连接实时互联网的关键途径 增强页面的交互性和动态功能［］ 常用的前端框架
+随着技术的不断进步，其功能和用途已经深入影响到 如 和 提供了组件化和状态管
+人们生活的各个层面［］ 在数字化迅速发展的当下， 理的高级功能，提高了用户界面开发的效率和可重用
+底层技术的不断革新推动了网站的功能 响应速度以 性 用户体验的优化也是前端设计的一个重要方面，
+及交互复杂性的全面提升，这种进步不仅改变了网站 直接影响到用户的满意度和产品的易用性
+的表现形式，也深刻影响了业务处理 互动交流和信 后端(服务器端)包括 服务器 数据库和业
+息共享的方式 为了充分理解并掌握这些复杂的工 务逻辑的处理 服务器如 和
+具 框架和平台以及为了创建动态且功能全面的在线 负责处理来自客户端的 请求和响
+体验，本文将深入探讨 开发的核心技术及其构 应 数据库则是数据的中央存储库，其关键数据的管
+成的广阔而复杂的生态系统，分析当前 技术的 理和操作对网站功能至关重要 数据库管理系统包
+发展趋势，探讨各种现代 框架和平台相互作用 括关系型数据库 和非关系型数据
+的方式以及这些技术如何使得现代网站能够提供更 库 等，各有其特定的适用场景和优
+丰富的用户体验和更高的技术性能 此外，本文还将 势 此外，为了简化数据库操作并提高开发效率，对
+探讨这些技术在未来网络应用中的潜在应用以及可 象关系映射工具如 中的 或 中
+行性的发展思路，旨在为网站开发者和技术决策者提 的 提供了一个数据模型与数据库之间的抽
+供可行性的发展思路 象层，允许开发者用面向对象的方法来管理数据库
+当前 开发结构 这样不仅提升了开发速度，也降低了维护的复
+随着技术的进步和流程的优化， 开发领域持 杂性［］
+续经历深刻的变革 在全栈 开发架构中，前端 全栈开发的常用技术栈，如 (
+(客户端)主要使用 和 等技术 )和 (
+来构建和设计用户界面 负责定义页面的结 )通过整合各自的前后端
+作者简介:董泽曦( ) ，男，硕士研究生;研究方向:计算机网络技术
+通信作者:查里斯 佩雷拉( ) ，男，副教授，博士;研究方向:物联网 ( ) 普适计算
+
+================================================================================
+
+文件: 《自然语言处理实战》_霍布森·莱恩.pdf
+页数: 1
+无法提取文本内容
+
+================================================================================
+
+文件: 融合大语言模型与知识图谱的抑郁症中西医结合智能问答系统构建研究_谭平.pdf
+页数: 10
+内容样本:
+·1·
+上海中医药杂志 年第 卷第 期 ， ， ，
+2025 59 7 Shanghai J Tradit Chin Med Vol.59 No.7 Jul. 2025
+人 工 智 能 与 中 医 药 前 沿 研 究 专 栏
+： -
+DOI 10.16305/j.1007 1334.2025.z20240925004
+融合大语言模型与知识图谱的抑郁症中西医结合
+智能问答系统构建研究
+谭 平 ，刘惠娜 ，韦昌法 ，
+1 2 13
+湖南中医药大学信息科学与工程学院（湖南 长沙 ）； 湖南中医药大学医学院（湖南 长沙 ）；
+1. 410208 2. 410208
+湖南省智慧中医工程技术研究中心（湖南 长沙 ）
+3. 410208
+【摘要】 目的 构建一个融合大语言模型与知识图谱的抑郁症中西医结合智能问答系统，通过精准的问题处理、高效的知识
+检索及专业的回答生成，为抑郁症患者及医疗人员提供高效、准确的诊疗支持，推动抑郁症诊疗的智能化发展。方法 基于
+《抑郁症中西医结合诊疗指南》，利用 库与 图数据库，构建以“病-证-症-治-法-方-药”为核心的抑郁症知识图
+py2neo Neo4j
+谱，并通过模板匹配技术，将自然语言问题转换为结构化查询，结合 语句和大语言模型（ ）生成专业回答。
+Cypher ChatGLM4
+结果 所构建的抑郁症知识图谱包含了 个实体节点以及 条实体关系，其模式层包含 种实体类型、 种关系类型，
+303 436 19 14
+成功实现了数据的可视化，能够辅助临床医生直观查看和检索诊疗数据。该系统能够准确处理抑郁症相关问题，提供高效和
+精准的回答。结论 该系统在抑郁症诊疗中展现出良好的应用潜力，可辅助临床医生进行疾病诊疗和临床决策，有助于诊疗
+指南的知识共享、推广以及诊疗过程的规范化和标准化，该知识图谱和智能问答系统的构建思路也可为其他疾病的智能诊疗
+提供参考和借鉴。
+【关键词】 人工智能；大语言模型；知识图谱；抑郁症；智能问答；诊疗指南
+Construction of an intelligent question⁃answering system for depression combining traditional
+Chinese medicine and Western medicine based on large language models and knowledge graphs
+， ， ，
+1 2 13
+TAN Ping LIU Huina WEI Changfa
+1.School of Informatics and Engineering， Hunan University of Chinese Medicine， Changsha， Hunan 410208， China；
+2.Medical School， Hunan University of Chinese Medicine， Changsha， Hunan 410208， China； 3.Hunan Smart Traditional
+Chinese Medicine Engineering Technology Research Center ， Changsha， Hunan 410208， China
+Abstract： Objective -
+To construct an intelligent questionanswering system that integrates large language models and knowledge graphs for
+-
+depression treatment combining traditional Chinese medicine and Western medicine. The questionanswering system aims to provide efficient and
+，
+accurate diagnostic and therapeutic support for both patients and healthcare professionals through precise question processing efficient knowledge
+， ， Methods
+retrieval and professional answer generation thereby promoting the intelligent development of depression diagnosis and treatment. Based
+Guidelines for Integrating Traditional Chines
+
+================================================================================
+
+文件: fpubh-13-1540946.pdf
+页数: 17
+内容样本:
+TYPE OriginalResearch
+PUBLISHED 20February2025
+DOI 10.3389/fpubh.2025.1540946
+Building an intelligent diabetes
+Q&A system with knowledge
+OPENACCESS
+EDITEDBY graphs and large language
+UffeKockWiil,
+UniversityofSouthernDenmark,Denmark
+models
+REVIEWEDBY
+R.Mythili,
+SRMInstituteofScienceandTechnology,
+Ramapuram,India
+JoelOduro-Afriyie, ZhenkaiQin 1,2,DongzeWu1,ZhidongZang3,
+OriGenAI,UnitedStates
+XiaolongChen4*,HongfengZhang4* andCoraUnInWong4
+*CORRESPONDENCE
+XiaolongChen 1SchoolofInformationTechnology,GuangxiPoliceCollege,Nanning,China,2SchoolofComputer
+chen_xiaolong123@126.com ScienceandArtificialIntelligence,SouthwestJiaotongUniversity,Chengdu,China,3SchoolofSocial
+HongfengZhang Development,YangzhouUniversity,Yangzhou,China,4FacultyofHumanitiesandSocialSciences,
+hfengzhang@mpu.edu.mo MacaoPolytechnicUniversity,Macao,China
+RECEIVED06December2024
+ACCEPTED27January2025
+PUBLISHED20February2025 Introduction: This paper introduces an intelligent question-answering system
+CITATION designed to deliver personalized medical information to diabetic patients. By
+QinZ,WuD,ZangZ,ChenX,ZhangHand integrating large language models with knowledge graphs, the system aims to
+WongCUI(2025)Buildinganintelligent
+providemoreaccurateandcontextuallyrelevantmedicalguidance,addressing
+diabetesQ&Asystemwithknowledgegraphs
+andlargelanguagemodels. the limitations of traditional healthcare systems in handling complex medical
+Front.PublicHealth13:1540946.
+queries.
+doi:10.3389/fpubh.2025.1540946
+Methods: The system combines a Neo4j-based knowledge graph with the
+COPYRIGHT
+Baichuan2-13BandQwen2.5-7Bmodels.Toenhanceperformance,Low-Rank
+©2025 Qin,Wu,Zang,Chen,Zhangand
+Wong.Thisisanopen-accessarticle Adaptation (LoRA) and prompt-based learning techniques are applied. These
+distributedunderthetermsoftheCreative methodsimprovethesystem’s semanticunderstandingandabilitytogenerate
+CommonsAttributionLicense(CCBY).The
+high-quality responses. The system’s performance is evaluated using entity
+use,distributionorre
+
+================================================================================
+
+文件: 基于知识图谱的医疗问答关键技术研究_张卓群.pdf
+页数: 87
+内容样本:
+硕 士 学 位 论 文
+题 目： 基于知识图谱的医疗问答关键
+技术研究
+研 究 生 张卓群
+专 业 计算机科学与技术
+指导教师 王荣波 副教授
+黄孝喜 副教授
+完成日期 2024 年 5 月
+
+================================================================================
+
+文件: 基于知识图谱的医疗问答系统研究与实现_刘星翔.pdf
+页数: 80
+内容样本:
+分类号： 密级：
+U D C ： 学号：T20200024
+南 昌 大 学 同 等 学 力 申 请 硕 士 学 位 研 究 生
+学 位 论 文
+基于知识图谱的医疗问答系统研究与实现
+Research and implementation of Medical Q-A system based on
+Knowledge Atlas
+刘星翔
+培养单位（院、系）：数学与计算机学院
+指导教师姓名、职称：伍军云 副教授
+申请学位的学科门类：工学
+学科专业名称：计算机科学与技术
+论文答辩日期： 2023 年 11 月 25 日
+答辩委员会主席：
+评阅人：
+2023 年 11 月 25 日
+
+================================================================================
+
+文件: 基于知识图谱和大语言模型融合的川崎病问答系统研究_王金.pdf
+页数: 6
+内容样本:
+2025年7月10日 Jul.2025
+第 9 卷 第 13 期 Modern I现nf代orm信a息tio科n T技echnology Vol.9 No.13
+DOI:10.19850/j.cnki.2096-4706.2025.13.022
+基于知识图谱和大语言模型融合的川崎病问答系统研究
+王金 1，贺向前 2
+（1.重庆医科大学人工智能医学学院，重庆 400016；2.重庆医科大学生物医学工程学院，重庆 400016）
+摘 要：针对川崎病知识资源建设存在不足的问题，文章提出了一种基于大语言模型智能体的川崎病问答系统构
+建方法。该方法通过识别用户问题中的关键医学实体和知识图谱关系类型，构建查询模板，并将问题中的医学实体作
+为参数传入，以实现精准查询。系统通过计算问题特征（关键实体+关系类型）与知识三元组的余弦相似度，筛选出
+相关的知识内容，并结合大语言模型生成专业回答。结果表明，基于自建川崎病知识图谱的问答系统包含查询语句构建、
+知识检索与过滤、问答三个模块。评估结果显示，该系统能够准确识别用户查询意图，并结合知识图谱的专业知识与
+大语言模型的推理能力，生成专业且全面的回答，有助于促进川崎病知识资源建设及健康知识的普及。
+关键词：川崎病；知识图谱；大语言模型（LLM）；问答系统
+中图分类号：TP391 文献标识码：A 文章编号：2096-4706（2025）13-0113-06
+Research on Kawasaki Disease Question-answering System Based on Knowledge
+Graph and Large Language Model Fusion
+WANG Jin1, HE Xiangqian2
+(1.College of Artificial Intelligence Medicine, Chongqing Medical University, Chongqing 400016, China;
+2.College of Biomedical Engineering, Chongqing Medical University, Chongqing 400016, China)
+Aiming at the problem of insufficient knowledge resource construction of Kawasaki Disease, this paper
+Abstract:
+proposes a construction method of Kawasaki Disease question-answering system based on Large Language Model (LLM)
+agent. This method constructs a query template by identifying the key medical entities in the user's problem and the relationship
+type of Knowledge Graph, and introduces the medical entities in the problem as parameters to achieve accurate query. The
+system filters out the relevant knowledge content by calculating the cosine similarity between the problem features (key
+entities+relationship types) and the knowledge triples, and combines the LLM to generate professional answers. The results show
+that the question-answering system based on the self-built Kawasaki Disease Knowledge Graph includes three modules: query
+statement construction, knowledge retrieval and filtering, and question-answering. The evaluation results show that the system
+can accurately identify the user's query intention, and combines the professional knowledge o
+
+================================================================================
+
+文件: 基于混合动态掩码与多策略融合的医疗知识图谱问答_王润周.pdf
+页数: 17
+内容样本:
+计算机科学与探索 1673-9418/2024/18(10)-2770-17
+JournalofFrontiersofComputerScienceandTechnology doi:10.3778/j.issn.1673-9418.2401072
+基于混合动态掩码与多策略融合的医疗知识图谱问答
+王润周，张新生+
+西安建筑科技大学 管理学院，西安 710055
++通信作者 E-mail:zhangxs@xauat.edu.cn
+摘 要：医疗知识图谱问答结合医学知识和自然语言处理技术，为医疗从业者和患者提供准确、快速的问答服
+务。随着数据激增，现有的中文医疗知识图谱不够全面，并且医学问题复杂多义，准确识别实体信息、生成通
+俗易懂的回答仍有挑战。提出了一种基于混合动态掩码与多策略融合的医疗知识图谱问答框架。通过整合
+公开数据集与医药平台的疾病知识，构建了一个包含34167个实体和297463条关系的医疗知识图谱，涵盖疾
+病、药品、食物等多个类别。提出BERT-MaskAttention-BiLSTM-CRF混合动态掩码模型来精确识别输入的医
+疗实体信息，更有效地关注重要内容，去除冗余信息干扰。采用实体对齐策略将医疗实体进行统一和标准化，
+通过意图识别策略深入理解用户的查询意图，结合大型语言模型对知识图谱的输出进行润色，保证回答内容
+更加容易理解。实验结果表明，在实体识别对比实验中模型的宏观平均F1值达到0.9602，在问答测试实验中，
+平均准确率达到0.9656，且生成的内容更加通俗易懂，可解释性强。
+关键词：混合动态掩码；多策略融合；知识图谱；医疗问答；大语言模型
+文献标志码：A 中图分类号：TP391
+Medical Knowledge Graph Question-Answering System Based on Hybrid Dynamic
+Masking and Multi-strategy Fusion
+WANG Runzhou, ZHANG Xinsheng+
+SchoolofManagement,Xi'anUniversityofArchitectureandTechnology,Xi'an710055,China
+Abstract: Medical knowledge graph question-answering combines medical knowledge and natural language pro-
+cessing technology to provide accurate and fast question-answering services for medical practitioners and patients.
+However, the current Chinese medical knowledge graphs are not comprehensive enough due to the surge in data.
+Additionally, the complex and ambiguous nature of medical questions poses a significant challenge in accurately
+identifying entity information and generating answers that are both easily comprehensible and accessible to the public.
+This paper proposes a medical knowledge graph question-answering framework based on hybrid dynamic masking
+and multi-strategy fusion. Initially, a medical knowledge graph encompassing 34167 entities and 297463 relationships
+is constructed by integrating public datasets and disease knowledge from medical platforms, covering categories
+such as diseases, medications, and food. Subsequently, a BERT-MaskAttention-BiLSTM-CRF hybrid dynamic masking
+model is introduced to accurately identify medical entity in
+
+================================================================================
+
+文件: 基于B_S框架的交互式在线翻译系统设计_林睿睿.pdf
+页数: 5
+内容样本:
+年 月 日 现代电子技术
+2021 5 1 May 2021
+第 卷第 期
+44 9 ModernElectronicsTechnique Vol.44 No.9
+： 111155
+DOI 10.16652/j.issn.1004⁃373x.2021.09.023
+引用格式：林睿睿，黄锦桥 基于 框架的交互式在线翻译系统设计 现代电子技术， ，（）：
+. B/S [J]. 2021 44 9 115⁃119.
+基于 B/S 框架的交互式在线翻译系统设计
+林睿睿，黄锦桥
+（陕西科技大学镐京学院，陕西 西安 ）
+712046
+摘 要：针对当前现有系统翻译准确性不足、存在滞后性的问题，设计一种基于浏览器服务器模式（ 结构）的交互式
+/ B/S
+在线翻译系统。该系统框架是在 数据逻辑层、业务逻辑层和显示逻辑层三层架构的基础上设计出来的，降低了系统设计
+B/S
+的复杂性，系统硬件部分主要针对源语言采集处理硬件、语言翻译硬件以及目标语言输出硬件进行分析，再分别设计源语言
+采集处理、目标语言翻译、目标语言反馈三个子程序，实现系统软件设计。将汉、英、法三种样本语言相互翻译为另外两种语
+言作为研究对象，经对比测试，所设计系统的机器翻译评价指标（ ）值更大，翻译速度更快，解决了当前系统存在的问
+BLEU
+题，提高了交互质量。
+关键词： 框架；交互性；源语言采集处理；在线翻译系统； ；翻译速度；目标语言反馈；交互质量
+B/S BLEU
+中图分类号： 文献标识码： 文章编号： （ ）
+TN02⁃34 A 1004⁃373X 2021 09⁃0115⁃05
+Design of interactive online translation system based on B/S framework
+，
+LIN Ruirui HUANG Jinqiao
+（ ， ’ ， ）
+HaojingCollegeofShanxiUniversityofScience&Technology Xi an712046 China
+Abstract： （ ）
+An interactive online translation system based on Browser/Server B/S structure is designed to get rid of the
+，
+inaccuracy and lag in translation in the current systems. The system framework is designed on the basis of B/S data logic layer
+，
+business logic layer and display logic layer to ease the design. In terms of the system hardware the source language acquisition
+， ，
+and processing hardware language translation hardware and target language output hardware are mainly analyzed. And then the
+，
+source language acquisition and processing subprogram target language translation subprogram and target language feedback
+， ，
+subprogram are designed which constitutes the system software. The Chinese English and French sample languages are
+，
+respectively translated into the other two languages as the research object. After the comparative tests it can be seen that the
+（ ） ，
+bilingual evaluation understudy BLEU value of the designed system is the largest and its translation speed is faster which
+solves the problems existing in the current systems and improves the interaction quality.
+Keywords： ； ； ； ； ；
+B/S framework inter
+
+================================================================================
+
+文件: 基于知识图谱的医药自诊系统研究_毛威.pdf
+页数: 59
+内容样本:
+分类号：
+学校代码： 10153
+U D C ： 密 级：
+沈阳建筑大学
+硕士学位论文
+基于知识图谱的医药自诊系统研究
+Research on Medical Self-diagnosis System Based on
+Knowledge Graph
+作者姓名： 毛 威
+学 号： 2125290034
+指导教师： 任 义
+学科名称： 计算机科学与技术
+入学年月： 2021 年 9 月
+答辩日期： 2024 年 6 月 6 日 答辩委员会主席：
+
+================================================================================
+

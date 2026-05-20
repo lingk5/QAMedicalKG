@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500">
+<rect width="100%" height="100%" fill="white"/>
+<text x="450" y="30" font-size="14" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black" font-weight="bold">图6.1  系统功能测试结果</text>
+<rect x="50" y="55" width="60" height="32" fill="#E8E8E8" stroke="black" stroke-width="1"/>
+<text x="80.0" y="75" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black" font-weight="bold">编号</text>
+<rect x="110" y="55" width="180" height="32" fill="#E8E8E8" stroke="black" stroke-width="1"/>
+<text x="200.0" y="75" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black" font-weight="bold">测试问题</text>
+<rect x="290" y="55" width="200" height="32" fill="#E8E8E8" stroke="black" stroke-width="1"/>
+<text x="390.0" y="75" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black" font-weight="bold">问题类型</text>
+<rect x="490" y="55" width="180" height="32" fill="#E8E8E8" stroke="black" stroke-width="1"/>
+<text x="580.0" y="75" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black" font-weight="bold">系统回答</text>
+<rect x="670" y="55" width="130" height="32" fill="#E8E8E8" stroke="black" stroke-width="1"/>
+<text x="735.0" y="75" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black" font-weight="bold">测试结果</text>
+<rect x="50" y="87" width="60" height="32" fill="white" stroke="black" stroke-width="0.5"/>
+<text x="80.0" y="107" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">1</text>
+<rect x="110" y="87" width="180" height="32" fill="white" stroke="black" stroke-width="0.5"/>
+<text x="200.0" y="107" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">感冒有什么症状？</text>
+<rect x="290" y="87" width="200" height="32" fill="white" stroke="black" stroke-width="0.5"/>
+<text x="390.0" y="107" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">disease_symptom</text>
+<rect x="490" y="87" width="180" height="32" fill="white" stroke="black" stroke-width="0.5"/>
+<text x="580.0" y="107" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">发烧、咳嗽、鼻塞、流涕...</text>
+<rect x="670" y="87" width="130" height="32" fill="#C8E6C9" stroke="black" stroke-width="0.5"/>
+<text x="735.0" y="107" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="#2E7D32" font-weight="bold">通过</text>
+<rect x="50" y="119" width="60" height="32" fill="#F8F8F8" stroke="black" stroke-width="0.5"/>
+<text x="80.0" y="139" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">2</text>
+<rect x="110" y="119" width="180" height="32" fill="#F8F8F8" stroke="black" stroke-width="0.5"/>
+<text x="200.0" y="139" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">发烧应该吃什么药？</text>
+<rect x="290" y="119" width="200" height="32" fill="#F8F8F8" stroke="black" stroke-width="0.5"/>
+<text x="390.0" y="139" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">symptom_drug</text>
+<rect x="490" y="119" width="180" height="32" fill="#F8F8F8" stroke="black" stroke-width="0.5"/>
+<text x="580.0" y="139" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">可服用退烧药如对乙酰氨基酚...</text>
+<rect x="670" y="119" width="130" height="32" fill="#C8E6C9" stroke="black" stroke-width="0.5"/>
+<text x="735.0" y="139" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="#2E7D32" font-weight="bold">通过</text>
+<rect x="50" y="151" width="60" height="32" fill="white" stroke="black" stroke-width="0.5"/>
+<text x="80.0" y="171" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">3</text>
+<rect x="110" y="151" width="180" height="32" fill="white" stroke="black" stroke-width="0.5"/>
+<text x="200.0" y="171" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">糖尿病不能吃什么？</text>
+<rect x="290" y="151" width="200" height="32" fill="white" stroke="black" stroke-width="0.5"/>
+<text x="390.0" y="171" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">disease_not_food</text>
+<rect x="490" y="151" width="180" height="32" fill="white" stroke="black" stroke-width="0.5"/>
+<text x="580.0" y="171" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">忌食高糖、高脂肪食物...</text>
+<rect x="670" y="151" width="130" height="32" fill="#C8E6C9" stroke="black" stroke-width="0.5"/>
+<text x="735.0" y="171" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="#2E7D32" font-weight="bold">通过</text>
+<rect x="50" y="183" width="60" height="32" fill="#F8F8F8" stroke="black" stroke-width="0.5"/>
+<text x="80.0" y="203" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">4</text>
+<rect x="110" y="183" width="180" height="32" fill="#F8F8F8" stroke="black" stroke-width="0.5"/>
+<text x="200.0" y="203" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">高血压吃什么好？</text>
+<rect x="290" y="183" width="200" height="32" fill="#F8F8F8" stroke="black" stroke-width="0.5"/>
+<text x="390.0" y="203" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">disease_do_food</text>
+<rect x="490" y="183" width="180" height="32" fill="#F8F8F8" stroke="black" stroke-width="0.5"/>
+<text x="580.0" y="203" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">推荐芹菜、海带等食物...</text>
+<rect x="670" y="183" width="130" height="32" fill="#C8E6C9" stroke="black" stroke-width="0.5"/>
+<text x="735.0" y="203" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="#2E7D32" font-weight="bold">通过</text>
+<rect x="50" y="215" width="60" height="32" fill="white" stroke="black" stroke-width="0.5"/>
+<text x="80.0" y="235" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">5</text>
+<rect x="110" y="215" width="180" height="32" fill="white" stroke="black" stroke-width="0.5"/>
+<text x="200.0" y="235" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">肺炎的病因是什么？</text>
+<rect x="290" y="215" width="200" height="32" fill="white" stroke="black" stroke-width="0.5"/>
+<text x="390.0" y="235" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">disease_cause</text>
+<rect x="490" y="215" width="180" height="32" fill="white" stroke="black" stroke-width="0.5"/>
+<text x="580.0" y="235" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">细菌、病毒感染等...</text>
+<rect x="670" y="215" width="130" height="32" fill="#C8E6C9" stroke="black" stroke-width="0.5"/>
+<text x="735.0" y="235" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="#2E7D32" font-weight="bold">通过</text>
+<rect x="50" y="247" width="60" height="32" fill="#F8F8F8" stroke="black" stroke-width="0.5"/>
+<text x="80.0" y="267" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">6</text>
+<rect x="110" y="247" width="180" height="32" fill="#F8F8F8" stroke="black" stroke-width="0.5"/>
+<text x="200.0" y="267" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">糖尿病怎么预防？</text>
+<rect x="290" y="247" width="200" height="32" fill="#F8F8F8" stroke="black" stroke-width="0.5"/>
+<text x="390.0" y="267" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">disease_prevent</text>
+<rect x="490" y="247" width="180" height="32" fill="#F8F8F8" stroke="black" stroke-width="0.5"/>
+<text x="580.0" y="267" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">控制饮食、适量运动...</text>
+<rect x="670" y="247" width="130" height="32" fill="#C8E6C9" stroke="black" stroke-width="0.5"/>
+<text x="735.0" y="267" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="#2E7D32" font-weight="bold">通过</text>
+<rect x="50" y="279" width="60" height="32" fill="white" stroke="black" stroke-width="0.5"/>
+<text x="80.0" y="299" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">7</text>
+<rect x="110" y="279" width="180" height="32" fill="white" stroke="black" stroke-width="0.5"/>
+<text x="200.0" y="299" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">冠心病需要做哪些检查？</text>
+<rect x="290" y="279" width="200" height="32" fill="white" stroke="black" stroke-width="0.5"/>
+<text x="390.0" y="299" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">disease_check</text>
+<rect x="490" y="279" width="180" height="32" fill="white" stroke="black" stroke-width="0.5"/>
+<text x="580.0" y="299" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">心电图、心脏彩超...</text>
+<rect x="670" y="279" width="130" height="32" fill="#C8E6C9" stroke="black" stroke-width="0.5"/>
+<text x="735.0" y="299" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="#2E7D32" font-weight="bold">通过</text>
+<rect x="50" y="311" width="60" height="32" fill="#F8F8F8" stroke="black" stroke-width="0.5"/>
+<text x="80.0" y="331" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">8</text>
+<rect x="110" y="311" width="180" height="32" fill="#F8F8F8" stroke="black" stroke-width="0.5"/>
+<text x="200.0" y="331" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">感冒一般多久能好？</text>
+<rect x="290" y="311" width="200" height="32" fill="#F8F8F8" stroke="black" stroke-width="0.5"/>
+<text x="390.0" y="331" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">disease_lasttime</text>
+<rect x="490" y="311" width="180" height="32" fill="#F8F8F8" stroke="black" stroke-width="0.5"/>
+<text x="580.0" y="331" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">通常7-10天可自愈...</text>
+<rect x="670" y="311" width="130" height="32" fill="#C8E6C9" stroke="black" stroke-width="0.5"/>
+<text x="735.0" y="331" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="#2E7D32" font-weight="bold">通过</text>
+<rect x="50" y="55" width="750" height="32" fill="none" stroke="black" stroke-width="1"/>
+<text x="50" y="363" font-size="11" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="start" fill="black" font-weight="bold">测试统计：</text>
+<rect x="50" y="373" width="100" height="45" fill="#E8E8E8" stroke="black" stroke-width="1"/>
+<text x="100" y="393" font-size="16" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black" font-weight="bold">8</text>
+<text x="100" y="411" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">总用例数</text>
+<rect x="160" y="373" width="100" height="45" fill="#C8E6C9" stroke="black" stroke-width="1"/>
+<text x="210" y="393" font-size="16" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black" font-weight="bold">8</text>
+<text x="210" y="411" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">通过数</text>
+<rect x="270" y="373" width="100" height="45" fill="#FFCDD2" stroke="black" stroke-width="1"/>
+<text x="320" y="393" font-size="16" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black" font-weight="bold">0</text>
+<text x="320" y="411" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">失败数</text>
+<rect x="380" y="373" width="100" height="45" fill="#C8E6C9" stroke="black" stroke-width="1"/>
+<text x="430" y="393" font-size="16" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black" font-weight="bold">100%</text>
+<text x="430" y="411" font-size="9" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="middle" fill="black">通过率</text>
+<text x="50" y="438" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="start" fill="#666">测试环境：Windows 11 + Python 3.10 + Neo4j 4.4.31 + Flask</text>
+<text x="50" y="456" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" text-anchor="start" fill="#666">测试时间：2026年4月</text>
+</svg>

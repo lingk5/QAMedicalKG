@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="0 0 800 520">
+<rect width="100%" height="100%" fill="white"/>
+<text x="400" y="28" text-anchor="middle" font-size="16" font-family="SimHei, SimSun, serif" font-weight="bold" fill="black">图3.2  管理员用例图</text>
+
+<!-- 系统边界 -->
+<rect x="180" y="55" width="600" height="455" fill="white" stroke="black" stroke-width="2"/>
+<text x="480" y="45" text-anchor="middle" font-size="14" font-family="SimHei, SimSun, serif" font-weight="bold" fill="black">医药问答管理系统</text>
+
+<!-- 管理员小人 -->
+<line x1="100" y1="200" x2="100" y2="272" stroke="black" stroke-width="2"/>
+<line x1="100" y1="218" x2="80"  y2="206" stroke="black" stroke-width="2"/>
+<line x1="100" y1="218" x2="120" y2="206" stroke="black" stroke-width="2"/>
+<line x1="100" y1="272" x2="84"  y2="296" stroke="black" stroke-width="2"/>
+<line x1="100" y1="272" x2="116" y2="296" stroke="black" stroke-width="2"/>
+<circle cx="100" cy="189" r="11" fill="white" stroke="black" stroke-width="2"/>
+<text x="100" y="320" text-anchor="middle" font-size="14" font-family="SimHei, SimSun, serif" font-weight="bold" fill="black">管理员</text>
+
+<!-- 用例框 -->
+<!-- 行1 -->
+<rect x="260" y="85"  width="150" height="38" fill="white" stroke="black" stroke-width="1.5" rx="3"/>
+<text x="335" y="109" text-anchor="middle" font-size="13" font-family="SimHei, SimSun, serif" fill="black">数据批量导入</text>
+<rect x="440" y="85"  width="150" height="38" fill="white" stroke="black" stroke-width="1.5" rx="3"/>
+<text x="515" y="109" text-anchor="middle" font-size="13" font-family="SimHei, SimSun, serif" fill="black">数据导出</text>
+
+<!-- 行2 -->
+<rect x="260" y="155" width="150" height="38" fill="white" stroke="black" stroke-width="1.5" rx="3"/>
+<text x="335" y="179" text-anchor="middle" font-size="13" font-family="SimHei, SimSun, serif" fill="black">知识图谱维护</text>
+<rect x="440" y="155" width="150" height="38" fill="white" stroke="black" stroke-width="1.5" rx="3"/>
+<text x="515" y="179" text-anchor="middle" font-size="13" font-family="SimHei, SimSun, serif" fill="black">节点关系编辑</text>
+
+<!-- 行3 -->
+<rect x="260" y="225" width="150" height="38" fill="white" stroke="black" stroke-width="1.5" rx="3"/>
+<text x="335" y="249" text-anchor="middle" font-size="13" font-family="SimHei, SimSun, serif" fill="black">用户账号管理</text>
+<rect x="440" y="225" width="150" height="38" fill="white" stroke="black" stroke-width="1.5" rx="3"/>
+<text x="515" y="249" text-anchor="middle" font-size="13" font-family="SimHei, SimSun, serif" fill="black">权限管理</text>
+
+<!-- 行4 -->
+<rect x="260" y="310" width="150" height="38" fill="white" stroke="black" stroke-width="1.5" rx="3"/>
+<text x="335" y="334" text-anchor="middle" font-size="13" font-family="SimHei, SimSun, serif" fill="black">系统日志查看</text>
+<rect x="440" y="310" width="150" height="38" fill="white" stroke="black" stroke-width="1.5" rx="3"/>
+<text x="515" y="334" text-anchor="middle" font-size="13" font-family="SimHei, SimSun, serif" fill="black">数据备份恢复</text>
+
+<!-- 连线：管理员 → 各用例 -->
+<line x1="111" y1="283" x2="260" y2="104" stroke="black" stroke-width="1.2"/>
+<line x1="111" y1="283" x2="440" y2="104" stroke="black" stroke-width="1.2"/>
+<line x1="111" y1="283" x2="260" y2="174" stroke="black" stroke-width="1.2"/>
+<line x1="111" y1="283" x2="440" y2="174" stroke="black" stroke-width="1.2"/>
+<line x1="111" y1="283" x2="260" y2="244" stroke="black" stroke-width="1.2"/>
+<line x1="111" y1="283" x2="440" y2="244" stroke="black" stroke-width="1.2"/>
+<line x1="111" y1="283" x2="260" y2="329" stroke="black" stroke-width="1.2"/>
+<line x1="111" y1="283" x2="440" y2="329" stroke="black" stroke-width="1.2"/>
+</svg>

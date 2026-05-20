@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+  width="800" height="520" viewBox="0 0 800 520">
+<rect width="100%" height="100%" fill="white"/>
+<text x="400" y="28" text-anchor="middle" font-size="16" font-family="SimHei, "Microsoft YaHei", sans-serif" font-weight="bold" fill="black">图4.2  系统功能层次图</text>
+
+<rect x="250.0" y="42" width="300" height="44" fill="white" stroke="black" stroke-width="2" rx="4"/>
+<text x="400.0" y="68" text-anchor="middle" font-size="13" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black" font-weight="bold">医药知识图谱问答系统</text>
+<rect x="60" y="110" width="110" height="40" fill="white" stroke="black" stroke-width="1.5" rx="4"/>
+<text x="115.0" y="123.4" text-anchor="middle" font-size="11" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black"><tspan x="115.0" dy="0">智能问答</tspan><tspan x="115.0" dy="13.2">模块</tspan></text>
+<rect x="200" y="110" width="110" height="40" fill="white" stroke="black" stroke-width="1.5" rx="4"/>
+<text x="255.0" y="123.4" text-anchor="middle" font-size="11" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black"><tspan x="255.0" dy="0">知识图谱</tspan><tspan x="255.0" dy="13.2">可视化</tspan></text>
+<rect x="340" y="110" width="110" height="40" fill="white" stroke="black" stroke-width="1.5" rx="4"/>
+<text x="395.0" y="123.4" text-anchor="middle" font-size="11" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black"><tspan x="395.0" dy="0">疾病百科</tspan><tspan x="395.0" dy="13.2">模块</tspan></text>
+<rect x="480" y="110" width="110" height="40" fill="white" stroke="black" stroke-width="1.5" rx="4"/>
+<text x="535.0" y="123.4" text-anchor="middle" font-size="11" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black"><tspan x="535.0" dy="0">系统管理</tspan><tspan x="535.0" dy="13.2">模块</tspan></text>
+<rect x="620" y="110" width="110" height="40" fill="white" stroke="black" stroke-width="1.5" rx="4"/>
+<text x="675.0" y="123.4" text-anchor="middle" font-size="11" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black"><tspan x="675.0" dy="0">数据管理</tspan><tspan x="675.0" dy="13.2">模块</tspan></text>
+<line x1="400.0" y1="86" x2="115.0" y2="110" stroke="black" stroke-width="1.2"/>
+<line x1="400.0" y1="86" x2="255.0" y2="110" stroke="black" stroke-width="1.2"/>
+<line x1="400.0" y1="86" x2="395.0" y2="110" stroke="black" stroke-width="1.2"/>
+<line x1="400.0" y1="86" x2="535.0" y2="110" stroke="black" stroke-width="1.2"/>
+<line x1="400.0" y1="86" x2="675.0" y2="110" stroke="black" stroke-width="1.2"/>
+<line x1="115.0" y1="150" x2="115.0" y2="170" stroke="black" stroke-width="1.2"/>
+<rect x="60" y="170" width="110" height="32" fill="white" stroke="black" stroke-width="1" rx="4"/>
+<text x="115.0" y="187.0" text-anchor="middle" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black">自然语言理解</text>
+<rect x="60" y="204" width="110" height="32" fill="white" stroke="black" stroke-width="1" rx="4"/>
+<text x="115.0" y="221.0" text-anchor="middle" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black">意图识别</text>
+<rect x="60" y="238" width="110" height="32" fill="white" stroke="black" stroke-width="1" rx="4"/>
+<text x="115.0" y="255.0" text-anchor="middle" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black">实体抽取</text>
+<rect x="60" y="272" width="110" height="32" fill="white" stroke="black" stroke-width="1" rx="4"/>
+<text x="115.0" y="289.0" text-anchor="middle" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black">Cypher生成</text>
+<line x1="255.0" y1="150" x2="255.0" y2="170" stroke="black" stroke-width="1.2"/>
+<rect x="200" y="170" width="110" height="32" fill="white" stroke="black" stroke-width="1" rx="4"/>
+<text x="255.0" y="187.0" text-anchor="middle" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black">力导向图展示</text>
+<rect x="200" y="204" width="110" height="32" fill="white" stroke="black" stroke-width="1" rx="4"/>
+<text x="255.0" y="221.0" text-anchor="middle" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black">节点搜索</text>
+<rect x="200" y="238" width="110" height="32" fill="white" stroke="black" stroke-width="1" rx="4"/>
+<text x="255.0" y="255.0" text-anchor="middle" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black">关系探索</text>
+<rect x="200" y="272" width="110" height="32" fill="white" stroke="black" stroke-width="1" rx="4"/>
+<text x="255.0" y="289.0" text-anchor="middle" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black">全局浏览</text>
+<line x1="395.0" y1="150" x2="395.0" y2="170" stroke="black" stroke-width="1.2"/>
+<rect x="340" y="170" width="110" height="32" fill="white" stroke="black" stroke-width="1" rx="4"/>
+<text x="395.0" y="187.0" text-anchor="middle" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black">疾病列表</text>
+<rect x="340" y="204" width="110" height="32" fill="white" stroke="black" stroke-width="1" rx="4"/>
+<text x="395.0" y="221.0" text-anchor="middle" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black">字母筛选</text>
+<rect x="340" y="238" width="110" height="32" fill="white" stroke="black" stroke-width="1" rx="4"/>
+<text x="395.0" y="255.0" text-anchor="middle" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black">关键词搜索</text>
+<rect x="340" y="272" width="110" height="32" fill="white" stroke="black" stroke-width="1" rx="4"/>
+<text x="395.0" y="289.0" text-anchor="middle" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black">详情展示</text>
+<line x1="535.0" y1="150" x2="535.0" y2="170" stroke="black" stroke-width="1.2"/>
+<rect x="480" y="170" width="110" height="32" fill="white" stroke="black" stroke-width="1" rx="4"/>
+<text x="535.0" y="187.0" text-anchor="middle" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black">系统配置</text>
+<rect x="480" y="204" width="110" height="32" fill="white" stroke="black" stroke-width="1" rx="4"/>
+<text x="535.0" y="221.0" text-anchor="middle" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black">日志审计</text>
+<line x1="675.0" y1="150" x2="675.0" y2="170" stroke="black" stroke-width="1.2"/>
+<rect x="620" y="170" width="110" height="32" fill="white" stroke="black" stroke-width="1" rx="4"/>
+<text x="675.0" y="187.0" text-anchor="middle" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black">知识图谱导入</text>
+<rect x="620" y="204" width="110" height="32" fill="white" stroke="black" stroke-width="1" rx="4"/>
+<text x="675.0" y="221.0" text-anchor="middle" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black">数据维护</text>
+</svg>

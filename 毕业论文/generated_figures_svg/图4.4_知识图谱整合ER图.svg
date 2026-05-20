@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+  width="800" height="560" viewBox="0 0 800 560">
+<rect width="100%" height="100%" fill="white"/>
+<text x="400" y="28" text-anchor="middle" font-size="16" font-family="SimHei, "Microsoft YaHei", sans-serif" font-weight="bold" fill="black">图4.4  知识图谱整合ER图</text>
+
+<rect x="340" y="55" width="120" height="50" fill="#E3F2FD" stroke="black" stroke-width="2" rx="4"/>
+<text x="400" y="72.8" text-anchor="middle" font-size="12" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black" font-weight="bold"><tspan x="400" dy="0">Drug</tspan><tspan x="400" dy="14.399999999999999">(药品)</tspan></text>
+<rect x="60" y="55" width="120" height="50" fill="#FFEBEE" stroke="black" stroke-width="1.5" rx="4"/>
+<text x="120" y="72.8" text-anchor="middle" font-size="12" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black"><tspan x="120" dy="0">Disease</tspan><tspan x="120" dy="14.399999999999999">(疾病)</tspan></text>
+<rect x="620" y="55" width="120" height="50" fill="#E8F5E9" stroke="black" stroke-width="1.5" rx="4"/>
+<text x="680" y="72.8" text-anchor="middle" font-size="12" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black"><tspan x="680" dy="0">Symptom</tspan><tspan x="680" dy="14.399999999999999">(症状)</tspan></text>
+<rect x="60" y="235" width="120" height="50" fill="#FFF9C4" stroke="black" stroke-width="1.5" rx="4"/>
+<text x="120" y="252.8" text-anchor="middle" font-size="12" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black"><tspan x="120" dy="0">Department</tspan><tspan x="120" dy="14.399999999999999">(科室)</tspan></text>
+<rect x="340" y="235" width="120" height="50" fill="#F3E5F5" stroke="black" stroke-width="1.5" rx="4"/>
+<text x="400" y="252.8" text-anchor="middle" font-size="12" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black"><tspan x="400" dy="0">Check</tspan><tspan x="400" dy="14.399999999999999">(检查)</tspan></text>
+<rect x="620" y="235" width="120" height="50" fill="#FFE0B2" stroke="black" stroke-width="1.5" rx="4"/>
+<text x="680" y="252.8" text-anchor="middle" font-size="12" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black"><tspan x="680" dy="0">Food</tspan><tspan x="680" dy="14.399999999999999">(食物)</tspan></text>
+<rect x="340" y="385" width="120" height="50" fill="#E0E0E0" stroke="black" stroke-width="1.5" rx="4"/>
+<text x="400" y="402.8" text-anchor="middle" font-size="12" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black"><tspan x="400" dy="0">Producer</tspan><tspan x="400" dy="14.399999999999999">(生产商)</tspan></text>
+<line x1="400" y1="105" x2="120" y2="55" stroke="black" stroke-width="1.2"/>
+<text x="260.0" y="75.0" text-anchor="middle" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="#555555">TREATS</text>
+<line x1="400" y1="105" x2="680" y2="55" stroke="black" stroke-width="1.2"/>
+<text x="540.0" y="75.0" text-anchor="middle" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="#555555">HAS_SIDE_EFFECT</text>
+<line x1="400" y1="105" x2="120" y2="235" stroke="black" stroke-width="1.2"/>
+<text x="260.0" y="165.0" text-anchor="middle" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="#555555">BELONGS_TO</text>
+<line x1="400" y1="105" x2="400" y2="235" stroke="black" stroke-width="1.2"/>
+<text x="400.0" y="165.0" text-anchor="middle" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="#555555">HAS_CHECK</text>
+<line x1="400" y1="105" x2="680" y2="235" stroke="black" stroke-width="1.2"/>
+<text x="540.0" y="165.0" text-anchor="middle" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="#555555">DO_EAT / NOT_EAT</text>
+<line x1="120" y1="105" x2="120" y2="235" stroke="black" stroke-width="1.2"/>
+<text x="120.0" y="165.0" text-anchor="middle" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="#555555">HAS_SYMPTOM</text>
+<line x1="400" y1="105" x2="400" y2="385" stroke="black" stroke-width="1.2"/>
+<text x="400.0" y="240.0" text-anchor="middle" font-size="10" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="#555555">PRODUCED_BY</text>
+<text x="60" y="460" text-anchor="start" font-size="11" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="#555555">说明：本图展示了医药知识图谱中所有核心实体及其关系。</text>
+<text x="60" y="480" text-anchor="start" font-size="11" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="#555555">Drug（药品）是核心实体，与其余6类实体均存在关系。</text>
+<text x="60" y="500" text-anchor="start" font-size="11" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="#555555">数据来源：medical2.json，通过build_medicalgraph.py导入Neo4j。</text>
+</svg>

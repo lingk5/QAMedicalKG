@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+  width="800" height="600" viewBox="0 0 800 600">
+<rect width="100%" height="100%" fill="white"/>
+<text x="400" y="28" text-anchor="middle" font-size="16" font-family="SimHei, "Microsoft YaHei", sans-serif" font-weight="bold" fill="black">图3.4  疾病详情查询流程图</text>
+
+<circle cx="400.0" cy="40" r="8" fill="black"/>
+<marker id="arr_400.0_48_400.0_68" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="400.0" y1="48" x2="400.0" y2="68" stroke="black" stroke-width="1.5" marker-end="url(#arr_400.0_48_400.0_68)"/>
+<rect x="300.0" y="68" width="200" height="38" fill="white" stroke="black" stroke-width="1.5" rx="4"/>
+<text x="400.0" y="92" text-anchor="middle" font-size="12" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black">进入疾病列表/搜索</text>
+<marker id="arr_400.0_106_400.0_126" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="400.0" y1="106" x2="400.0" y2="126" stroke="black" stroke-width="1.5" marker-end="url(#arr_400.0_106_400.0_126)"/>
+<polygon points="400.0,126.0 470.0,156.0 400.0,186.0 330.0,156.0" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="400.0" y="153.4" text-anchor="middle" font-size="11" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black"><tspan x="400.0" dy="0">选择搜索</tspan><tspan x="400.0" dy="13.2">方式？</tspan></text>
+<marker id="arr_330.0_156_220.0_156" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="330.0" y1="156" x2="220.0" y2="156" stroke="black" stroke-width="1.5" marker-end="url(#arr_330.0_156_220.0_156)"/><text x="283.0" y="160.0" text-anchor="start" font-size="11" fill="#555555" font-family="SimHei, "Microsoft YaHei", sans-serif">字母索引</text>
+<rect x="120.0" y="136" width="140" height="38" fill="white" stroke="black" stroke-width="1.2" rx="4"/>
+<text x="190.0" y="159" text-anchor="middle" font-size="11" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black">按字母导航</text>
+<marker id="arr_190.0_174_190.0_194" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="190.0" y1="174" x2="190.0" y2="194" stroke="black" stroke-width="1.5" marker-end="url(#arr_190.0_174_190.0_194)"/>
+<rect x="120.0" y="194" width="140" height="38" fill="white" stroke="black" stroke-width="1.2" rx="4"/>
+<text x="190.0" y="217" text-anchor="middle" font-size="11" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black">显示疾病列表</text>
+<marker id="arr_190.0_232_190.0_252" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="190.0" y1="232" x2="190.0" y2="252" stroke="black" stroke-width="1.5" marker-end="url(#arr_190.0_232_190.0_252)"/>
+<marker id="arr_470.0_156_580.0_156" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="470.0" y1="156" x2="580.0" y2="156" stroke="black" stroke-width="1.5" marker-end="url(#arr_470.0_156_580.0_156)"/><text x="533.0" y="160.0" text-anchor="start" font-size="11" fill="#555555" font-family="SimHei, "Microsoft YaHei", sans-serif">关键词</text>
+<rect x="520.0" y="136" width="140" height="38" fill="white" stroke="black" stroke-width="1.2" rx="4"/>
+<text x="590.0" y="159" text-anchor="middle" font-size="11" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black">输入疾病名称</text>
+<marker id="arr_590.0_174_590.0_194" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="590.0" y1="174" x2="590.0" y2="194" stroke="black" stroke-width="1.5" marker-end="url(#arr_590.0_174_590.0_194)"/>
+<polygon points="590.0,194.0 660.0,224.0 590.0,254.0 520.0,224.0" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="590.0" y="221.4" text-anchor="middle" font-size="11" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black"><tspan x="590.0" dy="0">找到</tspan><tspan x="590.0" dy="13.2">结果？</tspan></text>
+<marker id="arr_590.0_254_590.0_274" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="590.0" y1="254" x2="590.0" y2="274" stroke="black" stroke-width="1.5" marker-end="url(#arr_590.0_254_590.0_274)"/><text x="598.0" y="268.0" text-anchor="start" font-size="11" fill="#555555" font-family="SimHei, "Microsoft YaHei", sans-serif">找到</text>
+<rect x="520.0" y="274" width="140" height="38" fill="white" stroke="black" stroke-width="1.2" rx="4"/>
+<text x="590.0" y="297" text-anchor="middle" font-size="11" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black">显示疾病卡片</text>
+<marker id="arr_660.0_228_740.0_228" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="660.0" y1="228" x2="740.0" y2="228" stroke="black" stroke-width="1.5" marker-end="url(#arr_660.0_228_740.0_228)"/><text x="708.0" y="232.0" text-anchor="start" font-size="11" fill="#555555" font-family="SimHei, "Microsoft YaHei", sans-serif">未找到</text>
+<rect x="740.0" y="208" width="140" height="38" fill="white" stroke="black" stroke-width="1.2" rx="4"/>
+<text x="810.0" y="231" text-anchor="middle" font-size="11" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black">提示：未找到</text>
+<marker id="arr_810.0_246_810.0_286" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="810.0" y1="246" x2="810.0" y2="286" stroke="black" stroke-width="1.5" marker-end="url(#arr_810.0_246_810.0_286)"/>
+<marker id="arr_810.0_286_590.0_274" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="810.0" y1="286" x2="590.0" y2="274" stroke="black" stroke-width="1.5" marker-end="url(#arr_810.0_286_590.0_274)"/>
+<marker id="arr_190.0_232_190.0_320" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="190.0" y1="232" x2="190.0" y2="320" stroke="black" stroke-width="1.5" marker-end="url(#arr_190.0_232_190.0_320)"/>
+<marker id="arr_590.0_312_590.0_320" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="590.0" y1="312" x2="590.0" y2="320" stroke="black" stroke-width="1.5" marker-end="url(#arr_590.0_312_590.0_320)"/>
+<rect x="300.0" y="320" width="200" height="38" fill="white" stroke="black" stroke-width="1.5" rx="4"/>
+<text x="400.0" y="344" text-anchor="middle" font-size="12" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black">点击查看疾病详情</text>
+<marker id="arr_400.0_358_400.0_378" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="400.0" y1="358" x2="400.0" y2="378" stroke="black" stroke-width="1.5" marker-end="url(#arr_400.0_358_400.0_378)"/>
+<rect x="300.0" y="378" width="200" height="38" fill="white" stroke="black" stroke-width="1.5" rx="4"/>
+<text x="400.0" y="402" text-anchor="middle" font-size="12" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black">渲染疾病详情页</text>
+<marker id="arr_400.0_416_400.0_436" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="400.0" y1="416" x2="400.0" y2="436" stroke="black" stroke-width="1.5" marker-end="url(#arr_400.0_416_400.0_436)"/>
+<polygon points="400.0,436.0 470.0,466.0 400.0,496.0 330.0,466.0" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="400.0" y="463.4" text-anchor="middle" font-size="11" font-family="SimHei, "Microsoft YaHei", sans-serif" fill="black"><tspan x="400.0" dy="0">继续</tspan><tspan x="400.0" dy="13.2">浏览？</tspan></text>
+<marker id="arr_330.0_466_230.0_466" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="330.0" y1="466" x2="230.0" y2="466" stroke="black" stroke-width="1.5" marker-end="url(#arr_330.0_466_230.0_466)"/><text x="288.0" y="470.0" text-anchor="start" font-size="11" fill="#555555" font-family="SimHei, "Microsoft YaHei", sans-serif">是</text>
+<marker id="arr_230.0_466_230.0_106" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="230.0" y1="466" x2="230.0" y2="106" stroke="black" stroke-width="1.5" marker-end="url(#arr_230.0_466_230.0_106)"/>
+<marker id="arr_230.0_106_300.0_106" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="230.0" y1="106" x2="300.0" y2="106" stroke="black" stroke-width="1.5" marker-end="url(#arr_230.0_106_300.0_106)"/>
+<marker id="arr_470.0_466_570.0_466" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="470.0" y1="466" x2="570.0" y2="466" stroke="black" stroke-width="1.5" marker-end="url(#arr_470.0_466_570.0_466)"/><text x="528.0" y="470.0" text-anchor="start" font-size="11" fill="#555555" font-family="SimHei, "Microsoft YaHei", sans-serif">否</text>
+<marker id="arr_570.0_466_570.0_543" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="570.0" y1="466" x2="570.0" y2="543" stroke="black" stroke-width="1.5" marker-end="url(#arr_570.0_466_570.0_543)"/>
+<circle cx="570.0" cy="551" r="8" fill="black"/>
+</svg>

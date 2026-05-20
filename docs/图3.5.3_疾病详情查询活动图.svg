@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="7.8" viewBox="0 0 16 7.8">
+<rect width="100%" height="100%" fill="white"/>
+<circle cx="8.00" cy="0.50" r="0.16" fill="black"/>
+<marker id="M1" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="8.00" y1="0.34" x2="8.00" y2="0.72" stroke="black" stroke-width="1.2" marker-end="url(#M1)"/>
+<rect x="6.90" y="0.46" width="2.20" height="0.52" rx="0.08" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="8.00" y="0.72" text-anchor="middle" dominant-baseline="middle" font-size="10" fill="black" font-family="Microsoft YaHei, SimHei, sans-serif"><tspan dy="0.0" x="8.00">选择搜索方式</tspan></text>
+<marker id="M2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="8.00" y1="0.98" x2="8.00" y2="1.39" stroke="black" stroke-width="1.2" marker-end="url(#M2)"/>
+<rect x="6.90" y="1.28" width="2.20" height="0.52" rx="0.08" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="8.00" y="1.54" text-anchor="middle" dominant-baseline="middle" font-size="10" fill="black" font-family="Microsoft YaHei, SimHei, sans-serif"><tspan dy="0.0" x="8.00">选择搜索方式</tspan></text>
+<marker id="M3" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="5.36" y1="2.36" x2="6.90" y2="1.80" stroke="black" stroke-width="1.2" marker-end="url(#M3)"/><text x="6.13" y="1.90" text-anchor="middle" font-size="9" fill="black">字母索引</text>
+<rect x="4.26" y="2.10" width="2.20" height="0.52" rx="0.08" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="5.36" y="2.36" text-anchor="middle" dominant-baseline="middle" font-size="10" fill="black" font-family="Microsoft YaHei, SimHei, sans-serif"><tspan dy="0.0" x="5.36">点击字母导航</tspan></text>
+<marker id="M4" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="5.36" y1="2.10" x2="5.36" y2="3.44" stroke="black" stroke-width="1.2" marker-end="url(#M4)"/>
+<rect x="4.26" y="2.92" width="2.20" height="0.52" rx="0.08" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="5.36" y="3.18" text-anchor="middle" dominant-baseline="middle" font-size="10" fill="black" font-family="Microsoft YaHei, SimHei, sans-serif"><tspan dy="0.0" x="5.36">展示该字母疾病列表</tspan></text>
+<marker id="M5" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="5.36" y1="2.92" x2="5.36" y2="4.26" stroke="black" stroke-width="1.2" marker-end="url(#M5)"/>
+<rect x="4.26" y="3.74" width="2.20" height="0.52" rx="0.08" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="5.36" y="4.00" text-anchor="middle" dominant-baseline="middle" font-size="10" fill="black" font-family="Microsoft YaHei, SimHei, sans-serif"><tspan dy="0.0" x="5.36">选择目标疾病</tspan></text>
+<marker id="M6" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="5.36" y1="3.74" x2="5.36" y2="5.08" stroke="black" stroke-width="1.2" marker-end="url(#M6)"/>
+<rect x="4.26" y="4.56" width="2.20" height="0.52" rx="0.08" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="5.36" y="4.82" text-anchor="middle" dominant-baseline="middle" font-size="10" fill="black" font-family="Microsoft YaHei, SimHei, sans-serif"><tspan dy="0.0" x="5.36">展示疾病卡片</tspan></text>
+<marker id="M7" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="10.64" y1="2.36" x2="9.10" y2="1.80" stroke="black" stroke-width="1.2" marker-end="url(#M7)"/><text x="9.87" y="1.90" text-anchor="middle" font-size="9" fill="black">关键词搜索</text>
+<rect x="9.54" y="2.10" width="2.20" height="0.52" rx="0.08" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="10.64" y="2.36" text-anchor="middle" dominant-baseline="middle" font-size="10" fill="black" font-family="Microsoft YaHei, SimHei, sans-serif"><tspan dy="-5.0" x="10.64">输入疾病名称</tspan><tspan x="10.64" dy="11">Cypher模糊查询</tspan></text>
+<marker id="M8" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="10.64" y1="2.10" x2="10.64" y2="3.44" stroke="black" stroke-width="1.2" marker-end="url(#M8)"/>
+<polygon points="10.64,3.44 11.74,3.18 10.64,2.92 9.54,3.18" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="10.64" y="3.18" text-anchor="middle" dominant-baseline="middle" font-size="9" fill="black" font-family="Microsoft YaHei, SimHei, sans-serif"><tspan dy="0.0" x="10.64">查询结果?</tspan></text>
+<marker id="M9" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="10.64" y1="2.92" x2="10.64" y2="4.26" stroke="black" stroke-width="1.2" marker-end="url(#M9)"/><text x="10.64" y="3.41" text-anchor="middle" font-size="9" fill="black">找到</text>
+<rect x="9.54" y="3.74" width="2.20" height="0.52" rx="0.08" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="10.64" y="4.00" text-anchor="middle" dominant-baseline="middle" font-size="10" fill="black" font-family="Microsoft YaHei, SimHei, sans-serif"><tspan dy="0.0" x="10.64">展示疾病卡片</tspan></text>
+<marker id="M10" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="13.28" y1="3.18" x2="11.74" y2="3.18" stroke="black" stroke-width="1.2" marker-end="url(#M10)"/><text x="12.51" y="3.00" text-anchor="middle" font-size="9" fill="black">未找到</text>
+<rect x="12.18" y="2.92" width="2.20" height="0.52" rx="0.08" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="13.28" y="3.18" text-anchor="middle" dominant-baseline="middle" font-size="10" fill="black" font-family="Microsoft YaHei, SimHei, sans-serif"><tspan dy="-5.0" x="13.28">提示：未找到</tspan><tspan x="13.28" dy="11">该疾病</tspan></text>
+<line x1="13.28" y1="2.92" x2="13.28" y2="2.41" stroke="black" stroke-width="1.2"/>
+<line x1="13.28" y1="2.41" x2="6.90" y2="2.41" stroke="black" stroke-width="1.2"/>
+<marker id="M11" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="6.90" y1="2.41" x2="6.90" y2="1.80" stroke="black" stroke-width="1.2" marker-end="url(#M11)"/>
+<marker id="M12" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="5.36" y1="4.56" x2="5.36" y2="5.49" stroke="black" stroke-width="1.2" marker-end="url(#M12)"/>
+<marker id="M13" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="10.64" y1="3.74" x2="10.64" y2="5.49" stroke="black" stroke-width="1.2" marker-end="url(#M13)"/>
+<line x1="5.36" y1="5.43" x2="10.64" y2="5.43" stroke="black" stroke-width="1.2"/>
+<marker id="M14" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="8.00" y1="5.43" x2="8.00" y2="5.67" stroke="black" stroke-width="1.2" marker-end="url(#M14)"/>
+<rect x="6.90" y="6.23" width="2.20" height="0.52" rx="0.08" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="8.00" y="6.49" text-anchor="middle" dominant-baseline="middle" font-size="10" fill="black" font-family="Microsoft YaHei, SimHei, sans-serif"><tspan dy="-5.0" x="8.00">点击疾病卡片</tspan><tspan x="8.00" dy="11">查询完整属性 [Neo4j]</tspan></text>
+<marker id="M15" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="8.00" y1="6.23" x2="8.00" y2="7.57" stroke="black" stroke-width="1.2" marker-end="url(#M15)"/>
+<rect x="6.90" y="7.05" width="2.20" height="0.52" rx="0.08" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="8.00" y="7.31" text-anchor="middle" dominant-baseline="middle" font-size="10" fill="black" font-family="Microsoft YaHei, SimHei, sans-serif"><tspan dy="0.0" x="8.00">渲染疾病详情页</tspan></text>
+<marker id="M16" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="8.00" y1="7.57" x2="8.00" y2="8.39" stroke="black" stroke-width="1.2" marker-end="url(#M16)"/>
+<polygon points="8.00,8.39 9.10,8.13 8.00,7.87 6.90,8.13" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="8.00" y="8.13" text-anchor="middle" dominant-baseline="middle" font-size="9" fill="black" font-family="Microsoft YaHei, SimHei, sans-serif"><tspan dy="0.0" x="8.00">返回列表?</tspan></text>
+<marker id="M17" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="6.90" y1="8.13" x2="6.80" y2="8.13" stroke="black" stroke-width="1.2" marker-end="url(#M17)"/><text x="6.85" y="7.95" text-anchor="middle" font-size="9" fill="black">是</text>
+<marker id="M18" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="6.80" y1="8.13" x2="6.80" y2="1.80" stroke="black" stroke-width="1.2" marker-end="url(#M18)"/>
+<marker id="M19" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="6.90" y1="1.80" x2="6.80" y2="1.80" stroke="black" stroke-width="1.2" marker-end="url(#M19)"/>
+<marker id="M20" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="9.10" y1="7.87" x2="9.20" y2="7.87" stroke="black" stroke-width="1.2" marker-end="url(#M20)"/><text x="9.15" y="7.69" text-anchor="middle" font-size="9" fill="black">否</text>
+<marker id="M21" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="black"/></marker><line x1="9.20" y1="7.87" x2="9.20" y2="7.64" stroke="black" stroke-width="1.2" marker-end="url(#M21)"/>
+<circle cx="9.20" cy="7.64" r="0.16" fill="black"/>
+</svg>
